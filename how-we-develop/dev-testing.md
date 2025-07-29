@@ -181,12 +181,12 @@ Before it starts, can you tell
       const result = getPrimesUnder(10);
 
       // you need to fix length to see 6 is not one of the results
-      expect(result.total.length).toBe(3);
+      expect(result.total.length).toBe(4);
       expect(result.numbers[0]).toBe(2);
-      expect(result.numbers[0]).toBe(3);
+      expect(result.numbers[1]).toBe(3);
 
-      expect(result.numbers[0]).toBe(6);
-      expect(result.numbers[0]).toBe(7);
+      expect(result.numbers[2]).toBe(6);
+      expect(result.numbers[3]).toBe(7);
     });
     ```
 
