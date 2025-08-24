@@ -1,59 +1,59 @@
-# Data Migration <!-- omit in toc -->
+# Data migration <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Requirements](#requirements)
-  - [Types of Data](#types-of-data)
-  - [Source \& Destination](#source--destination)
+  - [Types of data](#types-of-data)
+  - [Source and destination](#source-and-destination)
   - [Scope](#scope)
 - [Preparation](#preparation)
   - [Scripting](#scripting)
   - [Actual amount of work](#actual-amount-of-work)
   - [Time](#time)
-  - [Engineers Input](#engineers-input)
-  - [Data Quality](#data-quality)
+  - [Engineers input](#engineers-input)
+  - [Data quality](#data-quality)
   - [Drill](#drill)
-  - [Manual Data \& Configuration](#manual-data--configuration)
+  - [Manual data and configuration](#manual-data-and-configuration)
   - [Execution agenda](#execution-agenda)
 - [Execution](#execution)
 - [Follow-ups](#follow-ups)
 
 ## Requirements
 
-### Types of Data
+### Types of data
 
-- Records in Database
+- Records in database
 - Files
   - Any convenient tools to transfer directly?
-- Hardcoded data in old system
+- Hardcoded data in the old system
 
-### Source & Destination
+### Source and destination
 
-- same kind of database?
-- same table structure?
-- same field & table naming?
+- Same kind of database?
+- Same table structure?
+- Same field and table naming?
 
-- same kind of storage solution?
-- same folder structure?
-- same filename?
+- Same kind of storage?
+- Same folder structure?
+- Same filenames?
 
 ### Scope
 
-- All Records vs Selected Set of data
-- Confirmed Scope
+- All records vs selected set of data
+- Confirmed scope
 - Manual effort
-- User Migration (Login required)
+- User migration (login required)
 
 ## Preparation
 
 ### Scripting
 
-- for Data Migration
-- for File Migration
-- for User Migration
-- for Testing
-- Code Review on scripts
-- SINGLE Document on EACH script
+- For data migration
+- For file migration
+- For user migration
+- For testing
+- Code review on scripts
+- Single document per script
 
 ### Actual amount of work
 
@@ -61,29 +61,29 @@ Table of Contents
 
 - Estimate the execution time
 
-### Engineers Input
+### Engineers input
 
 - Enough engineers
 
-### Data Quality
+### Data quality
 
-- whether data cleanup is needed
-  - normalize emails
-  - duplicate data
-  - corrupted data
+- Whether data cleanup is needed
+  - Normalize emails
+  - Duplicate data
+  - Corrupted data
 
 ### Drill
 
-- who to test
-- what to test
-- use real project(s)
+- Who to test
+- What to test
+- Use real project(s)
 - Measure the time needed for each step
 
-### Manual Data & Configuration
+### Manual data and configuration
 
-- who is going to do
-- when can be complete
-- block the normal use?
+- Who will do it
+- When it can be completed
+- Does it block normal use?
 
 ### Execution agenda
 
@@ -112,8 +112,8 @@ Table of Contents
   - Do not arrange any extra work
 - Get help if necessary
 - Errors
-  - Fix those only if it a critical blockers
-  - Be avoid to add something not on the scope
+  - Fix those only if they are critical blockers
+  - Avoid adding something not on the scope
 
 ## Follow-ups
 

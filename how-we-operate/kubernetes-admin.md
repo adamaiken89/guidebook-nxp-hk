@@ -1,10 +1,10 @@
-# Kubernetes Administration <!-- omit in toc -->
+# Kubernetes administration <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Tools](#tools)
 - [Plugins in Krew](#plugins-in-krew)
-  - [Set up \& Installation](#set-up--installation)
+  - [Set up and installation](#set-up-and-installation)
   - [Set up](#set-up)
   - [How to use](#how-to-use)
     - [kubectx](#kubectx)
@@ -18,24 +18,24 @@ Table of Contents
     - [kubespy](#kubespy)
     - [kurt](#kurt)
     - [outdated](#outdated)
-- [Short Names](#short-names)
+- [Short names](#short-names)
 
 ## Tools
 
 - kubectl
-  - to interact with the clusters
+  - Interact with clusters
 - azure-cli
-  - to interact with all Azure Resources
-- [krew](https://github.com/kubernetes-sigs/krew "https://github.com/kubernetes-sigs/krew")
-  - to install convenient plugins for kubectl
-- [kubecolor](https://kubecolor.github.io "https://kubecolor.github.io")
-  - to colorize the output of kubectl
+  - Interact with Azure resources
+- [krew](https://github.com/kubernetes-sigs/krew)
+  - Install plugins for kubectl
+- [kubecolor](https://kubecolor.github.io)
+  - Colorize kubectl output
 
 ![kubecolor](../what-we-share/kubecolor.png)
 
 ## Plugins in Krew
 
-### Set up & Installation
+### Set up and installation
 
 ```bash
 alias k="kubectl"
@@ -78,9 +78,9 @@ PROMPT=$PROMPT'$(kube_ps1)'
 
 ### How to use
 
-#### [kubectx](https://github.com/ahmetb/kubectx "https://github.com/ahmetb/kubectx")
+#### [kubectx](https://github.com/ahmetb/kubectx)
 
-- switch between contexts easily
+- Switch between contexts easily
 
 ```bash
 k ctx # list all contexts
@@ -94,9 +94,9 @@ k ctx nexplore-dev # switch to context `nexplore-dev`
 k ctx - # switch to the previous context
 ```
 
-#### [kubens](https://github.com/ahmetb/kubectx "https://github.com/ahmetb/kubectx")
+#### [kubens](https://github.com/ahmetb/kubectx)
 
-- switch between namespaces easily
+- Switch between namespaces easily
 
 ```bash
 k ns # list all namespaces
@@ -106,7 +106,7 @@ k ns # list all namespaces
 k ns core # switch to namespace core
 ```
 
-#### [stern](https://github.com/rancher/stern "https://github.com/rancher/stern")
+#### [stern](https://github.com/rancher/stern)
 
 - log tailing of multiple pods
 
@@ -114,7 +114,7 @@ k ns core # switch to namespace core
 k stern apps -A  # log tailing all components with pattern `apps`
 ```
 
-#### [kube-score](https://github.com/zegl/kube-score "https://github.com/zegl/kube-score")
+#### [kube-score](https://github.com/zegl/kube-score)
 
 - static manifest analyzer, can be used with CI/CD
 
@@ -122,7 +122,7 @@ k stern apps -A  # log tailing all components with pattern `apps`
 helm template my-app | kube-score score -
 ```
 
-#### [kube-allctx](https://github.com/onatm/kubectl-allctx "https://github.com/onatm/kubectl-allctx")
+#### [kube-allctx](https://github.com/onatm/kubectl-allctx)
 
 - fire commands to multiple contexts
 
@@ -130,7 +130,7 @@ helm template my-app | kube-score score -
 k allctx get pods --like apps -A
 ```
 
-#### [kubectl-iexec](https://github.com/gabeduke/kubectl-iexec "https://github.com/gabeduke/kubectl-iexec")
+#### [kubectl-iexec](https://github.com/gabeduke/kubectl-iexec)
 
 - search and exec pod
 
@@ -144,7 +144,7 @@ k iexec app # will show a list to select
 # ↓ Namespace: app | Pod: app-background-job-6b577d899f-gnq4s
 ```
 
-#### [kor](https://github.com/yonahd/kor "https://github.com/yonahd/kor")
+#### [kor](https://github.com/yonahd/kor)
 
 - discover unused resources
 
@@ -152,7 +152,7 @@ k iexec app # will show a list to select
 k kor all
 ```
 
-#### [kubescape](https://github.com/kubescape/kubescape "https://github.com/kubescape/kubescape")
+#### [kubescape](https://github.com/kubescape/kubescape)
 
 - scan security vulnerability on resources, operator is also available
 
@@ -160,7 +160,7 @@ k kor all
 k kubescape scan
 ```
 
-#### [kubespy](https://github.com/huazhihao/kubespy "https://github.com/huazhihao/kubespy")
+#### [kubespy](https://github.com/huazhihao/kubespy)
 
 - temporarily add more libraries to the pod for debugging
 
@@ -168,7 +168,7 @@ k kubescape scan
 k spy my-app -n app
 ```
 
-#### [kurt](https://github.com/soraro/kurt "https://github.com/soraro/kurt")
+#### [kurt](https://github.com/soraro/kurt)
 
 - show all restarted nodes and pods
 
@@ -217,7 +217,7 @@ k kurt all
 #  sleepyday-backend-6499b67b87-r96x8 sleepyday  0
 ```
 
-#### [outdated](https://github.com/replicatedhq/outdated "https://github.com/replicatedhq/outdated")
+#### [outdated](https://github.com/replicatedhq/outdated)
 
 - detect what resources are outdated and show the latest version available
 
@@ -231,7 +231,7 @@ k outdated
 # quay.io/jetstack/cert-manager-webhook                  v1.11.1               4.0.0-c875c7         3
 ```
 
-## Short Names
+## Short names
 
 ```shell
 k api-resources

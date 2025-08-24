@@ -1,27 +1,27 @@
-# Lean Software Development <!-- omit in toc -->
+# Lean software development <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [In short](#in-short)
-- [What is WASTE](#what-is-waste)
+- [What is waste](#what-is-waste)
 - [Lean principles](#lean-principles)
 - [Typical waste in software development](#typical-waste-in-software-development)
 - [Practices (some are grouped into SCRUM)](#practices-some-are-grouped-into-scrum)
-- [Opinion \& Clarification](#opinion--clarification)
+- [Opinion and clarification](#opinion-and-clarification)
 - [Questions](#questions)
 - [Reference](#reference)
 
 ## In short
 
-- Everything should be Just-in-Time
-- Eliminate `waste` (Muda, in Japanese - 無駄)
-- There are some ways to PRACTICE lean - however, Lean itself is more like philosophy
-- A quick summary - go to [WIKI](https://en.wikipedia.org/wiki/Lean_software_development)
+- Everything should be just-in-time
+- Eliminate waste (Muda, 無駄 in Japanese)
+- There are many ways to practice lean; lean itself is more of a philosophy
+- For a quick summary, see [Wikipedia](https://en.wikipedia.org/wiki/Lean_software_development)
 
-## What is WASTE
+## What is waste
 
-- PURE waste - Anything cannot add value to the customers
-- Necessary waste - Anything cannot add value to the customers BUT can make sure our work has VALUE
+- **Pure waste** – Anything that cannot add value for customers
+- **Necessary waste** – Anything that cannot add value for customers but ensures our work has value
 
 ## Lean principles
 
@@ -50,7 +50,7 @@ Table of Contents
 7. Defects
    - Do better Quality Assurance, which is a necessary waste
 8. Management activities
-   - Be avoid to actively track the statuses
+   - Avoid actively tracking the statuses
 
 ## Practices (some are grouped into SCRUM)
 
@@ -67,20 +67,20 @@ Table of Contents
    - Local measurement and then local optimization
 8. Test-driven development
 
-## Opinion & Clarification
+## Opinion and clarification
 
-- Human waiting is one of the most expensive waste. People practicing lean will try to KEEP people busy.
-- CYCLE time has introduced. Slack time is needed to review and improve the process
-- Measurements & Metrics are IMPORTANT indicators. Those expose:
+- Human waiting is one of the most expensive forms of waste; people practising lean try to keep people busy
+- Cycle time is used; slack time is needed to review and improve the process
+- Measurements and metrics are important indicators; they expose:
 
-  - overburden
-  - scope change
-  - low velocity
-  - poor quality
+  - Overburden
+  - Scope change
+  - Low velocity
+  - Poor quality
 
-  - Always review those at the end of each cycle
+  - Always review these at the end of each cycle
 
-- Decide later DOES NOT mean doing MVP. The quality actually still keeps it (very) HIGH. We deliver FEATURES that customers WANT at this moment ONLY
+- Deciding later does not mean doing an MVP; quality stays high. We deliver only the features customers want at that moment
 
 ## Questions
 
@@ -89,9 +89,9 @@ Table of Contents
 - Eliminate waste is the core concept on Lean, but who to execute?
 - In practice we expect a lot of work to be necessary waste. That is why we do it.
   - How to figure out those are actually PURE waste?
-- The stakeholder can delay the decision making ONLY IF the system is FLEXIBLE. Flexibility introduces complexity.
+- The stakeholder can delay the decision-making ONLY IF the system is FLEXIBLE. Flexibility introduces complexity.
   - Who and by What to decide?
 
 ## Reference
 
-- [Lean Software Development: An Agile Toolkit](https://www.oreilly.com/library/view/lean-software-development/0321150783 "https://www.oreilly.com/library/view/lean-software-development/0321150783")
+- [Lean Software Development: An Agile Toolkit](https://www.oreilly.com/library/view/lean-software-development/0321150783)

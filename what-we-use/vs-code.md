@@ -1,6 +1,6 @@
 # Visual Studio Code <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Tutorial](#tutorial)
 - [Add `code` command to the terminal](#add-code-command-to-the-terminal)
@@ -25,14 +25,14 @@ Table of Contents
 - [Settings](#settings)
 - [Markdown](#markdown)
 - [GitHub Copilot](#github-copilot)
-  - [The Inspiration](#the-inspiration)
+  - [The inspiration](#the-inspiration)
   - [Autocompletion](#autocompletion)
   - [Chat](#chat)
-    - [Inline Chat](#inline-chat)
-    - [Sidebar Chat](#sidebar-chat)
-    - [Voice Chat](#voice-chat)
+    - [Inline chat](#inline-chat)
+    - [Sidebar chat](#sidebar-chat)
+    - [Voice chat](#voice-chat)
   - [Three Ss](#three-ss)
-- [Recommended set up on repositories](#recommended-set-up-on-repositories)
+- [Recommended setup on repositories](#recommended-setup-on-repositories)
 - [Reference](#reference)
 
 ## Tutorial
@@ -50,7 +50,7 @@ Table of Contents
 
 Most of the images are soft-linked from the original plugin page
 
-### [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker "https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker")
+### [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
 
 ![Code Spell Checker](https://raw.githubusercontent.com/streetsidesoftware/vscode-spell-checker/main/images/suggestions.gif)
 
@@ -58,7 +58,7 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [Batch Rename](https://marketplace.visualstudio.com/items?itemName=JannisX11.batch-rename-extension "https://marketplace.visualstudio.com/items?itemName=JannisX11.batch-rename-extension")
+### [Batch Rename](https://marketplace.visualstudio.com/items?itemName=JannisX11.batch-rename-extension)
 
 ![Batch Rename](https://raw.githubusercontent.com/JannisX11/batch-rename/main/media/demo.gif)
 
@@ -66,7 +66,7 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens "https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens")
+### [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)
 
 ![Error Lens](https://raw.githubusercontent.com/usernamehw/vscode-error-lens/master/img/demo.png)
 
@@ -74,7 +74,7 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [Pretty TypeScript Errors](https://marketplace.visualstudio.com/items?itemName=yoavbls.pretty-ts-errors "https://marketplace.visualstudio.com/items?itemName=yoavbls.pretty-ts-errors")
+### [Pretty TypeScript Errors](https://marketplace.visualstudio.com/items?itemName=yoavbls.pretty-ts-errors)
 
 ![Pretty TypeScript Errors](https://raw.githubusercontent.com/yoavbls/pretty-ts-errors/b358fed5b4437be9fe109a836b77c6ca88a273a6/assets/this.png)
 
@@ -82,32 +82,32 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [SonarQube for IDE](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode "https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode")
+### [SonarQube for IDE](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)
 
 ![SonarQube for IDE](https://raw.githubusercontent.com/SonarSource/sonarlint-vscode/b446efa174ad1bf03a3c98a2fe68c7fe6c74b45c/images/sonarlint-vscode.gif)
 
 - Provide additional recommendations other than eslint
-- Further set up please refer to [Sonarqube](./sonarqube.md "./sonarqube.md")
+- For further setup, see [SonarQube](./sonarqube.md)
 
 ---
 
-### [jwt-decode](https://marketplace.visualstudio.com/items?itemName=jflbr.jwt-decoder "https://marketplace.visualstudio.com/items?itemName=jflbr.jwt-decoder")
+### [jwt-decode](https://marketplace.visualstudio.com/items?itemName=jflbr.jwt-decoder)
 
 ![jwt-decode](https://raw.githubusercontent.com/jflbr/jwt-decoder/master/images/demo-from-untitled-document.gif)
 
-- Decode JWT Token in VSCode
+- Decode JWT Token in VS Code
 
 ---
 
-### [Duplicate Action](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-duplicate "https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-duplicate")
+### [Duplicate Action](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-duplicate)
 
-![Duplicate Action](./duplicate-action.png "./duplicate-action.png")
+![Duplicate Action](./duplicate-action.png)
 
 - Click `Duplicate File or Directory` to duplicate the whole target group
 
 ---
 
-### [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens "https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens")
+### [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 
 ![GitLens](https://raw.githubusercontent.com/gitkraken/vscode-gitlens/main/images/docs/current-line-blame.png)
 
@@ -115,7 +115,7 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [Unix Time Converter](https://marketplace.visualstudio.com/items?itemName=espresso3389.unixtime-converter "https://marketplace.visualstudio.com/items?itemName=espresso3389.unixtime-converter")
+### [Unix Time Converter](https://marketplace.visualstudio.com/items?itemName=espresso3389.unixtime-converter)
 
 ![Unix Time Converter](https://raw.githubusercontent.com/espresso3389/unixtime-converter/master/images/intro.gif)
 
@@ -123,7 +123,7 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments "https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments")
+### [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
 
 ![Better Comments](https://raw.githubusercontent.com/aaron-bond/better-comments/084a906e73a3ca96d5319441714be8e3a2a8c385/images/better-comments.PNG)
 
@@ -131,15 +131,15 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare "https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare")
+### [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
 
 ![Live Share](https://user-images.githubusercontent.com/116461/47793782-4d253500-dcdc-11e8-9c76-3d9d5b474d9d.png)
 
-- Live sharing and collaboration tool on VScode
+- Live sharing and collaboration tool on VS Code
 
 ---
 
-### [Polacode 2022](https://marketplace.visualstudio.com/items?itemName=jeff-hykin.polacode-2019 "https://marketplace.visualstudio.com/items?itemName=jeff-hykin.polacode-2019")
+### [Polacode 2022](https://marketplace.visualstudio.com/items?itemName=jeff-hykin.polacode-2019)
 
 - Extract code segments as beautiful images
 
@@ -147,13 +147,13 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one "https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one")
+### [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 
 - Extra support on markdown
 
 ---
 
-### [Paste JSON as Code](https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype "https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype")
+### [Paste JSON as Code](https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype)
 
 - JSON with interfaces in typescript
 
@@ -161,17 +161,17 @@ Most of the images are soft-linked from the original plugin page
 
 ---
 
-### [Sort JSON Objects](https://marketplace.visualstudio.com/items?itemName=richie5um2.vscode-sort-json "https://marketplace.visualstudio.com/items?itemName=richie5um2.vscode-sort-json")
+### [Sort JSON Objects](https://marketplace.visualstudio.com/items?itemName=richie5um2.vscode-sort-json)
 
 - Sort JSON Objects
 
-![Sort JSON Objects](https://raw.githubusercontent.com/richie5um/vscode-sort-json/6a2930b71ef8418b1bde43b554c5ef85b8ddba1f/resources/usage.gif "https://raw.githubusercontent.com/richie5um/vscode-sort-json/6a2930b71ef8418b1bde43b554c5ef85b8ddba1f/resources/usage.gif")
+![Sort JSON Objects](https://raw.githubusercontent.com/richie5um/vscode-sort-json/6a2930b71ef8418b1bde43b554c5ef85b8ddba1f/resources/usage.gif)
 
-### [Postgres](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql "https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql")
+### [Postgres](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql)
 
 - Postgres Client integrated with AI
 
-![Postgres](https://raw.githubusercontent.com/microsoft/vscode-pgsql/87a9668276562adb42ee5a242524b01c914459e9/img/intro-vid.gif "https://raw.githubusercontent.com/microsoft/vscode-pgsql/87a9668276562adb42ee5a242524b01c914459e9/img/intro-vid.gif")
+![Postgres](https://raw.githubusercontent.com/microsoft/vscode-pgsql/87a9668276562adb42ee5a242524b01c914459e9/img/intro-vid.gif)
 
 ## Shortcuts
 
@@ -179,9 +179,9 @@ Most of the images are soft-linked from the original plugin page
 - Rename Symbols
 - Text Selection
   - After selected the text and do a right-click, the menu on the selected text and number bar is completely different
-- Dart Refactoring, check [Documentation for Dart Extension](https://dartcode.org/docs/refactorings-and-code-fixes "https://dartcode.org/docs/refactorings-and-code-fixes")
+- Dart refactoring: see [Documentation for Dart extension](https://dartcode.org/docs/refactorings-and-code-fixes)
 
-- [Refactoring Tips](https://code.visualstudio.com/docs/editor/refactoring "https://code.visualstudio.com/docs/editor/refactoring")
+- [Refactoring tips](https://code.visualstudio.com/docs/editor/refactoring)
 - Open `Settings` - `cmd` + `,`
 - Show `Refactor` - `cmd` + `.`
 - Split editor: `cmd` + `\`
@@ -200,6 +200,8 @@ Most of the images are soft-linked from the original plugin page
   - `>` - Command mode
   - `@` - local symbol search
   - `#` - global symbol search
+
+- Alternatively, `cmd` + `shift` + `.` to list all the symbols
 
 ## Settings
 
@@ -282,7 +284,7 @@ Most of the images are soft-linked from the original plugin page
 - Word Wrap
 - Autosave
 
-- [Typescript Editing](https://code.visualstudio.com/docs/typescript/typescript-editing "https://code.visualstudio.com/docs/typescript/typescript-editing")
+- [TypeScript editing](https://code.visualstudio.com/docs/typescript/typescript-editing)
 
 ## Markdown
 
@@ -297,13 +299,13 @@ Most of the images are soft-linked from the original plugin page
 
 ## GitHub Copilot
 
-### The Inspiration
+### The inspiration
 
 - It is a tool to help engineers to focus on `ideas` and `testing`
 - Less focus on syntax
 - Copilot does not know something it does not know (Hallucination)
 
-![Hallucination](./hallucination.png "./hallucination.png")
+![Hallucination](./hallucination.png)
 
 ### Autocompletion
 
@@ -326,7 +328,7 @@ Most of the images are soft-linked from the original plugin page
 - use `@terminal`, `@vscode` and `@workspace`
 - point to files by `#file:someFileName`, `#editor` and `#selection`
 
-#### Inline Chat
+#### Inline chat
 
 - `ctrl` / `cmd` + `I`
 
@@ -334,9 +336,7 @@ Most of the images are soft-linked from the original plugin page
 // q: what is software engineering?
 ```
 
-#### Sidebar Chat
-
-![sidebar chat](https://github.com/adamwan-nexplore/guidebook-nxp-hk/assets/124669872/dd9325eb-6988-4a78-94cf-140c36df84f2)
+#### Sidebar chat
 
 - Code copilot in the terminal
 
@@ -347,9 +347,7 @@ Most of the images are soft-linked from the original plugin page
 /git
 ```
 
-#### Voice Chat
-
-![voice chat](https://github.com/adamwan-nexplore/guidebook-nxp-hk/assets/124669872/d652878d-ea82-4e35-9042-bd4065cb78a4)
+#### Voice chat
 
 - `ctrl` / `cmd` + `I` AND `ctrl` / `cmd` + `I`
 
@@ -365,7 +363,7 @@ Most of the images are soft-linked from the original plugin page
 - copilot will give more score to files you open
 - highlight the code
 
-## Recommended set up on repositories
+## Recommended setup on repositories
 
 - File Path: `.vscode/settings.json`
 
@@ -453,7 +451,7 @@ Mobile
 
 ## Reference
 
-- [GitHub Copilot in VS Code](https://code.visualstudio.com/docs/copilot/overview "https://code.visualstudio.com/docs/copilot/overview")
-- [Getting started with GitHub Copilot](https://github.com/features/copilot/getting-started "https://github.com/features/copilot/getting-started")
-- [Top 5 Serious Time Savers in VS Code](https://www.youtube.com/watch?v=MLvLiWueESY "https://www.youtube.com/watch?v=MLvLiWueESY*")
-- [How I Set Up VS Code](https://www.youtube.com/watch?v=85q9FTdVyJs "https://www.youtube.com/watch?v=85q9FTdVyJs")
+- [GitHub Copilot in VS Code](https://code.visualstudio.com/docs/copilot/overview)
+- [Getting started with GitHub Copilot](https://github.com/features/copilot/getting-started)
+- [Top 5 serious time savers in VS Code](https://www.youtube.com/watch?v=MLvLiWueESY)
+- [How I set up VS Code](https://www.youtube.com/watch?v=85q9FTdVyJs)

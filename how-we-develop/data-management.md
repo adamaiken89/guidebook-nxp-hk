@@ -1,24 +1,22 @@
-# Data Management <!-- omit in toc -->
+# Data management <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Handle production data](#handle-production-data)
-- [Data Backup](#data-backup)
-  - [Patch Data: A few Records](#patch-data-a-few-records)
-  - [Patch Data: Whole Table / A few Tables](#patch-data-whole-table--a-few-tables)
-  - [Patch Data: Several Tables](#patch-data-several-tables)
+- [Data backup](#data-backup)
+  - [Patch data: a few records](#patch-data-a-few-records)
+  - [Patch data: whole table or a few tables](#patch-data-whole-table-or-a-few-tables)
+  - [Patch data: several tables](#patch-data-several-tables)
 
 ## Handle production data
 
-- ANY data patches should be prepared as a query script
-- All query scripts should be reviewed before executed
-- The original records should be backup in some kind
-- All scripts should present some ways to demonstrate your change is effective
-  - `returning *`
-  - all additional select statements
-- There MUST be at least one engineers as observers
-- A transaction is ALWAYS required
-- `commit` should be invoked until the observers AGREE to do so
+- All data patches must be prepared as query scripts
+- All query scripts must be reviewed before execution
+- Back up the original records in some form
+- Scripts must show that the change is effective (e.g. `RETURNING *`, or follow-up `SELECT` statements)
+- At least one engineer must observe
+- Always use a transaction
+- Run `COMMIT` only when observers agree
 
 ```sql
 BEGIN;
@@ -33,21 +31,21 @@ COMMIT;
 ROLLBACK;
 ```
 
-## Data Backup
+## Data backup
 
-### Patch Data: A few Records
+### Patch data: a few records
 
-- simply export the whole rows in a CSV file
+- Export the affected rows to a CSV file
 
-### Patch Data: Whole Table / A few Tables
+### Patch data: whole table or a few tables
 
-- try to back up the original data in-place
+- Back up the original data in place where possible
 
   ```sql
   CREATE TABLE users_20240227 AS
   SELECT * FROM users;
   ```
 
-### Patch Data: Several Tables
+### Patch data: several tables
 
-- dump the whole database
+- Dump the whole database

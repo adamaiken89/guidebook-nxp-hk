@@ -1,6 +1,6 @@
-# Typescript <!-- omit in toc -->
+# TypeScript <!-- omit in toc -->
 
-## Use object destruction
+## Use object destructuring
 
 ```typescript
 const values = param.values;
@@ -20,9 +20,9 @@ const {
 } = param;
 ```
 
-> Discussion: [The advantage of the Destructuring assignment in JavaScript/React](https://medium.com/@valentinemaillard1/the-advantage-of-the-destructuring-assignment-in-javascript-react-d4868ad42871 "https://medium.com/@valentinemaillard1/the-advantage-of-the-destructuring-assignment-in-javascript-react-d4868ad42871")
+> Discussion: [The advantage of the destructuring assignment in JavaScript/React](https://medium.com/@valentinemaillard1/the-advantage-of-the-destructuring-assignment-in-javascript-react-d4868ad42871)
 
-## Be avoid to mutate objects
+## Avoid mutating objects
 
 ```typescript
 delete group.id;
@@ -137,7 +137,7 @@ Return something meaningful when writing a function
 
 ## Promise.all
 
-- Be avoid to use `Promise.all` with arrays of unknown or dynamic length (e.g., arrays created with `map()`). Consider a modified version like [this](https://stackoverflow.com/questions/37213316/execute-batch-of-promises-in-series-once-promise-all-is-done-go-to-the-next-bat)
+- Avoid using `Promise.all` with arrays of unknown or dynamic length (e.g., arrays created with `map()`). Consider a modified version like [this](https://stackoverflow.com/questions/37213316/execute-batch-of-promises-in-series-once-promise-all-is-done-go-to-the-next-bat)
 
 ```typescript
 // can use up all the external resources
@@ -146,7 +146,7 @@ function runTogether(arr: number[]) {
 }
 ```
 
-## Positional Arguments vs Keyword Arguments
+## Positional arguments vs keyword arguments
 
 ```typescript
 // same type, can use wrongly

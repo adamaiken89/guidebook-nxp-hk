@@ -1,11 +1,11 @@
 # Introduction to Kubernetes <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [What is it?](#what-is-it)
 - [Prerequisites](#prerequisites)
-- [Declarative Design](#declarative-design)
-- [Common Resources](#common-resources)
+- [Declarative design](#declarative-design)
+- [Common resources](#common-resources)
 - [Tools](#tools)
 - [AOB](#aob)
 - [Checkpoints](#checkpoints)
@@ -15,15 +15,15 @@ Table of Contents
 
 Kubernetes (K8S) automates administrative work that will make sure containerized applications running correctly
 
-K8S can:
+K8s can:
 
-- monitor applications
-- decide applications deploying to what server(s)
-- restart applications if they are not working
-- upscale applications based on cpu &  memory usage
-- generate / re-new certificates for HTTPS
-- provide manifests setting up virtual networks
-- etc...
+- Monitor applications
+- Decide which server(s) applications deploy to
+- Restart applications when they fail
+- Scale applications based on CPU and memory usage
+- Generate or renew certificates for HTTPS
+- Provide manifests that set up virtual networks
+- And more
 
 ## Prerequisites
 
@@ -37,46 +37,46 @@ K8S can:
 - What is infrastructure as code? What is declarative infrastructure?
 - What is CloudNative?
 
-## Declarative Design
+## Declarative design
 
-Everything in K8S is a resource
+Everything in K8s is a resource
 
-Resource is defined by manifest file in yaml format
+A resource is defined by a manifest file in YAML format
 
-Resources can modify other resources by matching the annotations
+Resources can modify other resources by matching annotations
 
-## Common Resources
+## Common resources
 
 - configmaps
-  - configuration management
+  - Configuration management
 - **deployments**
-  - abstraction of `pods` AND `replicasets`
+  - Abstraction of `pods` and `replicasets`
 - horizontalpodautoscalers
-  - update the number of live pods should have based on cpu and memory usage
+  - Update the number of live pods based on CPU and memory usage
 - **ingresses**
-  - expose `pods` ports to external network
+  - Expose pod ports to the external network
 - jobs
-  - an containerized application that will run once only
+  - A containerized application that runs once
 - namespaces
-  - acts as a container to group resources logically
+  - Group resources logically
 - nodes
-  - refers to actual servers / virtual machines
+  - Actual servers or virtual machines
 - pods
-  - refers to actual containerized application(s)
+  - Containerized application(s)
 - replicasets
-  - increase / decrease the number of live pods available specified
+  - Increase or decrease the number of live pods
 - secrets
-  - similar to `configmaps`, with base64 encoded, values not shown in K8S logs
+  - Like `configmaps` but base64-encoded; values are not shown in K8s logs
 - **services**
-  - abstraction of virtual network configuration
+  - Abstraction of virtual network configuration
 
 ## Tools
 
 - **kubectl**
-  - a command line tool for administration
-  - provide commands to work with K8S clusters for administrative purpose
-  - provide extended features through plugin systems (krew)
-  - check [K8S Administration](../how-we-operate/kubernetes-admin.md#kubernetes-administration)
+  - Command-line tool for administration
+  - Works with K8s clusters for administrative tasks
+  - Extended features via plugin systems (krew)
+  - See [K8s administration](../how-we-operate/kubernetes-admin.md#kubernetes-administration)
 
   ![kubecolor](./kubecolor.png)
 
@@ -88,40 +88,40 @@ Resources can modify other resources by matching the annotations
     kubectl ctx
   ```
 
-- **[VSCode Plugin - Azure Kubernetes Service](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-aks-tools)**
-  - a plugin for VSCode & AKS for debugging
-  - provide features with **UIs**
-  - check [AKS Extensions](https://code.visualstudio.com/docs/azure/aksextensions)
+- **[VS Code plugin – Azure Kubernetes Service](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-aks-tools)**
+  - Plugin for VS Code and AKS for debugging
+  - Provides UI features
+  - See [AKS extensions](https://code.visualstudio.com/docs/azure/aksextensions)
 
   ![AKS UIs](vscode-aks.png)
 
   *- Go to `Kubernetes` -> `Clouds` -> Sign in with AD Account*
 
-- **[helm](https://helm.sh)**
-  - a command line tool for deployment
-  - the most popular one
-  - support template-based with inline scripting
-  - support release management
-  - this is what we are currently using
+- **[Helm](https://helm.sh)**
+  - Command-line tool for deployment
+  - The most popular option
+  - Template-based with inline scripting
+  - Release management
+  - This is what we currently use
 
-- [kustomize](https://kustomize.io)
-  - a command line tool for deployment
-  - a built-in tool provided by `kubectl`
+- [Kustomize](https://kustomize.io)
+  - Command-line tool for deployment
+  - Built into `kubectl`
 
-- [nelm](https://github.com/werf/nelm)
-  - the new kid (Year 2024 Sept)
-  - aim at replacing `helm`
-  - check [Nelm](https://itnext.io/finally-a-viable-helm-replacement-388d538f9e1f)
+- [Nelm](https://github.com/werf/nelm)
+  - Newer option (Sept 2024)
+  - Aims to replace Helm
+  - See [Nelm](https://itnext.io/finally-a-viable-helm-replacement-388d538f9e1f)
 
 ## AOB
 
-- [VSCode Plugin - Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack) - provide UIs for other commonly used Azure resources
+- [VS Code plugin – Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack) – UIs for other commonly used Azure resources
 
 ## Checkpoints
 
-- Name three resources in K8S that can make a container app to be callable externally?
-- What tools can you use to interact with K8S?
-- How can you get into certain pod?
+- Name three K8s resources that make a container app callable externally
+- What tools can you use to interact with K8s?
+- How can you get a shell in a specific pod?
 
 ## Reference
 

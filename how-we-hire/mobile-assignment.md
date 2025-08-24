@@ -1,4 +1,4 @@
-# Software Engineer Technical Challenge (Mobile)
+# Software engineer technical challenge (Mobile)
 
 ## Description
 
@@ -26,18 +26,18 @@ Get a list of photos
 
 We are using mockAPI to provide the mock response
 
-You can check the manual [MockAPI Documentation](https://github.com/mockapi-io/docs/wiki "https://github.com/mockapi-io/docs/wiki")
+See [MockAPI documentation](https://github.com/mockapi-io/docs/wiki)
 
 ## Requirements
 
-### User Requirements
+### User requirements
 
 - The user can see a list of photos with the location in chronological order
 - In the listing page, the user can search the photos using a keyword
 - In the listing page, the user can click each photo to see it individually with location, description and the name of creator
 - You are free to design the UI
 
-### Technical Requirements
+### Technical requirements
 
 - It must be production-ready to compile to Android and iOS
 - You should implement your solution using `Dart 3` and `Flutter 3.13`
@@ -45,16 +45,16 @@ You can check the manual [MockAPI Documentation](https://github.com/mockapi-io/d
 - Source codes should be stored in GitHub as a public repository
 - You should provide a README explaining your work
 
-### Bonus Points
+### Bonus points
 
 - Photo Caching (either use local database or local persistent storage)
 - Automated Tests
 - Pagination
 
-## Assessment Criteria
+## Assessment criteria
 
 - A functional App
-- Easy-to-follow implementations (state management, widgets, etc)
+- Easy-to-follow implementations (state management, widgets, etc.)
 - Good coding styles and formatting
 
 ## Submission

@@ -1,4 +1,4 @@
-# Escalation Procedures <!-- omit in toc -->
+# Escalation procedures <!-- omit in toc -->
 
 ```mermaid
 ---

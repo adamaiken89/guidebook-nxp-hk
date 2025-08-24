@@ -1,8 +1,8 @@
 # NestJS <!-- omit in toc -->
 
-## OpenAPI Specification
+## OpenAPI specification
 
-1. Remote Schema
+1. Remote schema
 
    https://{DOMAIN}/api-json (Swagger json)
    https://{DOMAIN}/api (Swagger Documentation)
@@ -13,11 +13,11 @@
    yarn generate:openapi
    ```
 
-   A json file will be generated in openapi/swagger.spec.json
+   A JSON file will be generated in `openapi/swagger.spec.json`
 
 ## Naming convention
 
-- All modules are in plural form.
-- Except `src/migrations`, all file names should be in lowercase, and with `-` as the delimiter between words
-- All entities should be in singular form and put under `entities` folders
-- Due to the conventions in `TypeORM`, the file names in `src/migrations` will be `{TIME-STAMP}-{MigrationName}`, where `MigrationName` will be Pascal-case.
+- All modules are in plural form
+- Except `src/migrations`, all file names should be lowercase with `-` as the delimiter between words
+- All entities should be in singular form and placed under `entities` folders
+- Due to TypeORM conventions, file names in `src/migrations` are `{TIMESTAMP}-{MigrationName}`, where `MigrationName` is PascalCase

@@ -1,24 +1,27 @@
-# Diagram as Code <!-- omit in toc -->
+# Diagram as code <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Choice of toolings](#choice-of-toolings)
-- [Advanced Use of Mermaid Themes](#advanced-use-of-mermaid-themes)
+- [Advanced use of Mermaid themes](#advanced-use-of-mermaid-themes)
 - [Legends](#legends)
   - [Flowcharts](#flowcharts)
 - [Shapes](#shapes)
   - [Remarks](#remarks)
 - [Edges](#edges)
+  - [Style](#style)
 - [Reference](#reference)
 
-For compatibility / auditing reasons, draw our diagrams by code
+For compatibility and auditing reasons, we draw our diagrams as code.
 
 ## Choice of toolings
 
-- [MermaidJS](https://mermaid.js.org "https://mermaid.js.org") - C4 Diagrams / ERD, Github supports preview
-- [PlantUML](https://plantuml.com "https://plantuml.com") - A more flexible layout / advanced diagrams
-- [Structurizr DSL](https://structurizr.com "https://structurizr.com")
-- [mermerd](https://github.com/KarnerTh/mermerd "https://github.com/KarnerTh/mermerd") - ERD from Database
+- [MermaidJS](https://mermaid.js.org) – C4 diagrams and ERD; GitHub supports preview
+- [PlantUML](https://plantuml.com) – More flexible layout and advanced diagrams
+- [Structurizr DSL](https://structurizr.com)
+- [mermerd](https://github.com/KarnerTh/mermerd) – ERD from database
+
+  Replace USERNAME, PASSWORD, PATH, and DATABASE with your own values. For example:
 
   ```bash
   ./mermerd \
@@ -28,14 +31,14 @@ For compatibility / auditing reasons, draw our diagrams by code
     --connectionString "postgresql://{USERNAME}:{PASSWORD}@{PATH}/{DATABASE}"
   ```
 
-## Advanced Use of Mermaid Themes
+## Advanced use of Mermaid themes
 
-- themes
-  - default - good in most cases
-  - base - for customisation
-  - dark - good for dark mode
-  - forest - green gradient palette
-  - neutral - printing on paper
+- Themes
+  - Default – Good in most cases
+  - Base – For customization
+  - Dark – Good for dark mode
+  - Forest – Green gradient palette
+  - Neutral – Printing on paper
 
 ## Legends
 
@@ -94,10 +97,10 @@ flowchart
 
 ### Remarks
 
-- **Diamond**: Should make the text short
+- **Diamond**: Keep the text short
 - **Rounded Rectangle**: Dashed edge to the shape
 - **Hexagon**: Alternate shape for decision
-  - a longer text is provided
+  - A longer text is provided
 
 ## Edges
 
@@ -139,12 +142,12 @@ flowchart
   A --|go|--> B %% more natural
 ```
 
-- subgraph - alternative to subroutine, represent something different from flowcharts
+- Subgraph – Alternative to subroutine; represents something different from flowcharts
 
-Style
+### Style
 
-- If it is a SMALL diagram, just code whatever you think it is the most efficient
-- If it is a LARGE diagram, usually more than 15 nodes, manage your CODE structurally
+- For a small diagram, code it in the most efficient way
+- For a large diagram (usually more than 15 nodes), manage your code structurally
 
 ```markdown
 ---
@@ -171,6 +174,6 @@ issue --> support-ticket
 
 ## Reference
 
-- [Diagram as Code](https://blog.bytebytego.com/p/diagram-as-code "https://blog.bytebytego.com/p/diagram-as-code")
-- [The Official Guide to Mermaid.js](https://mermaid.js.org/landing "https://mermaid.js.org/landing")
-- [Creating Software with Modern Diagramming Techniques](https://pragprog.com/titles/apdiag/creating-software-with-modern-diagramming-techniques "https://pragprog.com/titles/apdiag/creating-software-with-modern-diagramming-techniques")
+- [Diagram as Code](https://blog.bytebytego.com/p/diagram-as-code)
+- [The Official Guide to Mermaid.js](https://mermaid.js.org/landing)
+- [Creating Software with Modern Diagramming Techniques](https://pragprog.com/titles/apdiag/creating-software-with-modern-diagramming-techniques)

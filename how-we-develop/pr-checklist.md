@@ -32,6 +32,6 @@
 
 ## :books: Resources
 
-- [SmartBear - Best Practices for Code Review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review "https://smartbear.com/learn/code-review/best-practices-for-peer-code-review")
-- [Google - Code Review Developer Guide](https://google.github.io/eng-practices/review "https://google.github.io/eng-practices/review")
-- [GitLab - Code Review Guidelines](https://docs.gitlab.com/ee/development/code_review.html "https://docs.gitlab.com/ee/development/code_review.html")
+- [SmartBear – Best practices for code review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review)
+- [Google – Code review developer guide](https://google.github.io/eng-practices/review)
+- [GitLab – Code review guidelines](https://docs.gitlab.com/ee/development/code_review.html)

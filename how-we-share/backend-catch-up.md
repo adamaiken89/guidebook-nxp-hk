@@ -1,12 +1,12 @@
-# Backend Catch Up <!-- omit in toc -->
+# Backend catch-up <!-- omit in toc -->
 
 ## Style
 
-1 ~ 2 presenters speak to the team
+1–2 presenters speak to the team
 
 ## Frequency
 
-Every 1 month
+Every month
 
 ## Duration
 
@@ -14,32 +14,32 @@ Every 1 month
 
 ## Objectives
 
-- provide regular updates of the best practices we should follow
-- present one to two engineering topics that can foster the development of engineers
+- Provide regular updates on the best practices we follow
+- Present one or two engineering topics that support engineer development
 
 ## Preparation
 
-- presenters should prepare the material before it starts
+- Presenters should prepare the material before the session
 
 ## Agenda
 
 ## Engineering best practices
 
-- programming style (naming convention/ file structures)
-- SQL queries / indexing
-- application logging
-- git workflow
+- Programming style (naming convention, file structures)
+- SQL queries and indexing
+- Application logging
+- Git workflow
 - ChatOps
-- etc
+- And more
 
 ### Engineering topics (optional)
 
-- automated testing strategies
-- scrum
-- microservices & domain driven design / hexagonal architecture
-- c4 diagram & mermaidJS & PlantUML in markdown
-- typescript / javascript / v8 engine
+- Automated testing strategies
+- Scrum
+- Microservices and domain-driven design / hexagonal architecture
+- C4 diagram, Mermaid and PlantUML in markdown
+- TypeScript / JavaScript / V8 engine
 
 ## Extra (optional)
 
-- the topics not mentioned above
+- Topics not mentioned above

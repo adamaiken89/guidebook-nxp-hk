@@ -1,20 +1,20 @@
-# Github <!-- omit in toc -->
+# GitHub <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
-- [General Recommendation](#general-recommendation)
-- [Pull Request \& Branching](#pull-request--branching)
+- [General recommendation](#general-recommendation)
+- [Pull request and branching](#pull-request-and-branching)
 - [Category](#category)
-- [Continuous Integration](#continuous-integration)
-- [Access Rights](#access-rights)
+- [Continuous integration](#continuous-integration)
+- [Access rights](#access-rights)
 - [Reference](#reference)
 
-## General Recommendation
+## General recommendation
 
 1. Use your own avatar. The original one is too hard to know who you are.
 2. Make sure your username / name can show who you are.
 
-## Pull Request & Branching
+## Pull request and branching
 
 1. `rebase` rather than `merge`
 
@@ -42,15 +42,15 @@ Table of Contents
 
 3. Consider Auto-Merge
 4. Branch out from default branch, merge back to default branch
-5. Follow [Conventional Commits](https://www.conventionalcommits.org "https://www.conventionalcommits.org")
+5. Follow [Conventional Commits](https://www.conventionalcommits.org)
     - FORMAT: `type: [TICKET-NUMBER] commit messages`
     - REGEX: `^(promote|back|build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test){1}(\([\w\-\.]+\))?(!)?: \[CPCS\-[0-9]+\] ([\w ])+([\s\S]*)`
     - e.g. `feat: [CPCS-1234] add user endpoint`
-6. Set up [auto-link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/configuring-autolinks-to-reference-external-resources "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/configuring-autolinks-to-reference-external-resources") for tracking back JIRA Tasks
+6. Set up [auto-link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/configuring-autolinks-to-reference-external-resources) for tracking JIRA tasks
 
 ## Category
 
-Each repository should have a couple of topics (= #hashtag). It helps filtering and querying repository data by `gh`
+Each repository should have a couple of topics (= #hashtag). It helps filter and query repository data by `gh`
 
   | **topic**                 | **meaning**       |
   | ------------------------- | ----------------- |
@@ -62,7 +62,7 @@ Each repository should have a couple of topics (= #hashtag). It helps filtering 
   | #web                      | web               |
   | _topics other than above_ | which product     |
 
-## Continuous Integration
+## Continuous integration
 
 - Pull Request
   - Code Check
@@ -81,18 +81,18 @@ Each repository should have a couple of topics (= #hashtag). It helps filtering 
 - Environment Update
   - (Web) Smoke Tests
 
-## Access Rights
+## Access rights
 
-Is managed with `Teams`.
+Access is managed with teams
 
-- Be avoid to grant accesses to individual users
-- Have at least two teams `-devops` (owners) and `-developers`
+- Avoid granting access to individual users
+- Have at least two teams: `-devops` (owners) and `-developers`
 
 ## Reference
 
-- [Atomic Git Commit](https://www.aleksandrhovhannisyan.com/blog/atomic-git-commits "https://www.aleksandrhovhannisyan.com/blog/atomic-git-commits")
-- [Git - Book](https://git-scm.com/book "https://git-scm.com/book")
-- [Git: How to Squash all commit on branch](https://stackoverflow.com/questions/25356810/git-how-to-squash-all-commits-on-branch "https://stackoverflow.com/questions/25356810/git-how-to-squash-all-commits-on-branch")
-- [Git Internals](https://github.com/pluralsight/git-internals-pdf "https://github.com/pluralsight/git-internals-pdf")
-- [How Git Works](https://wizardzines.com/zines/git "https://wizardzines.com/zines/git")
-- [Oh Shit, git!](https://wizardzines.com/zines/oh-shit-git "https://wizardzines.com/zines/oh-shit-git")
+- [Atomic Git commit](https://www.aleksandrhovhannisyan.com/blog/atomic-git-commits)
+- [Git – Book](https://git-scm.com/book)
+- [Git: How to squash all commits on branch](https://stackoverflow.com/questions/25356810/git-how-to-squash-all-commits-on-branch)
+- [Git Internals](https://github.com/pluralsight/git-internals-pdf)
+- [How Git works](https://wizardzines.com/zines/git)
+- [Oh Shit, Git!](https://wizardzines.com/zines/oh-shit-git)

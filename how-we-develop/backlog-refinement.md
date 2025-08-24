@@ -1,11 +1,11 @@
-# Backlog Refinement / Review <!-- omit in toc -->
+# Backlog refinement and review <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Agenda](#agenda)
 - [Story points](#story-points)
   - [Meaning of each number](#meaning-of-each-number)
-- [Best Practices](#best-practices)
+- [Best practices](#best-practices)
 - [Reference](#reference)
 
 ## Agenda
@@ -30,13 +30,13 @@ Table of Contents
 
 **We should `NOT` start any development if there are no estimation in the tasks**
 
-Scale: `Fibonacci number` is a [good](https://www.mountaingoatsoftware.com/blog/why-the-fibonacci-sequence-works-well-for-estimating "https://www.mountaingoatsoftware.com/blog/why-the-fibonacci-sequence-works-well-for-estimating") tool to follow
+Scale: Fibonacci numbers are a [good tool to follow](https://www.mountaingoatsoftware.com/blog/why-the-fibonacci-sequence-works-well-for-estimating)
 
 Assign the number of story points to a task by:
 
-1. the amount of understanding
-2. the effort to implement
-3. the testing effort on `developers`
+1. The amount of understanding
+2. The effort to implement
+3. The testing effort on developers
 
 ### Meaning of each number
 
@@ -49,20 +49,20 @@ Break down the tasks if the estimation is larger than 5
 
 - 8 (very complicated, expected a week)
 
-- 13 (it will be super huge that we cannot imagine, even cant estimate the timeline)
+- 13 (it will be super huge that we cannot imagine, even can't estimate the timeline)
 
-- [spike](https://www.visual-paradigm.com/scrum/what-is-scrum-spike "https://www.visual-paradigm.com/scrum/what-is-scrum-spike")
+- [Spike](https://www.visual-paradigm.com/scrum/what-is-scrum-spike)
 
-It is possible to say the task is a `spike`, which means we do not know how to implement it
+You can mark a task as a `spike` when the implementation approach is unknown
 
-## Best Practices
+## Best practices
 
 Before the sprint starts:
 
-- Only Bugs / Tasks tickets have story points
-- Do not put tasks that exceeds the agreed capacity in any cases
+- Only bugs and task tickets have story points
+- Do not add tasks that exceed the agreed capacity
 
 ## Reference
 
-- [Backlog Refinement](https://www.atlassian.com/agile/scrum/backlog-refinement "https://www.atlassian.com/agile/scrum/backlog-refinement")
+- [Backlog refinement](https://www.atlassian.com/agile/scrum/backlog-refinement)
 - [Scrum Poker](https://www.scrumpoker-online.org/en)

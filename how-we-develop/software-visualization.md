@@ -1,6 +1,6 @@
-# Software Visualization <!-- omit in toc -->
+# Software visualization <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Why diagramming?](#why-diagramming)
 - [Before drawing a diagram, ask](#before-drawing-a-diagram-ask)
@@ -9,63 +9,63 @@ Table of Contents
 
 ## Why diagramming?
 
-Provide a quick reference or even an index of a **COMPLEX** system in different aspect
+Provide a quick reference or index of a complex system from different aspects
 
-- Can focus on ONE or a few specific aspects of the systems, WHILE documentations or source code always provide the full pictures
-- Most people like to read diagrams before jumping into the lengthy documentation / source code
+- Can focus on one or a few specific aspects while documentation or source code gives the full picture
+- Most people prefer to read diagrams before diving into lengthy documentation or source code
 
 ## Before drawing a diagram, ask
 
-- (People) Who read the diagrams?
-- (People) Who can help maintaining the diagrams?
-- (Context) Technical vs Business?
+- (People) Who reads the diagrams?
+- (People) Who can help maintain the diagrams?
+- (Context) Technical vs business?
 - (Context) How much information?
 - (Methodologies) What diagrams?
-  - Context Diagrams
-  - State Diagrams
-  - Sequence Diagrams
-  - Use Case Diagrams
-  - Flow Charts
+  - Context diagrams
+  - State diagrams
+  - Sequence diagrams
+  - Use case diagrams
+  - Flow charts
 
 ## Some ideas
 
 Q. (People) Who read the diagrams?
 
-A. Software Engineers
+A. Software engineers
 
-- can use more jargons to save drawing time
-- can use more professional diagrams to illustrate some complex ideas
+- Can use more jargon to save drawing time
+- Can use more professional diagrams to illustrate complex ideas
 
-A. Business Representatives
+A. Business representatives
 
-- evaluate the business values of the systems
-- provide insights how to deliver better business values
+- Evaluate the business value of the systems
+- Provide insights on how to deliver better business value
 
-A. Product Experts
+A. Product experts
 
-- understand the impact to introduce new features
-- make sure that those processes do make sense in a digital set up
+- Understand the impact of introducing new features
+- Ensure those processes make sense in a digital setup
 
-A. Domain Experts
+A. Domain experts
 
-- verify the systems with the real world activities
-- explore the additional missing parts to boost the values
+- Verify the systems against real-world activities
+- Explore missing parts to boost value
 
 ---
 
-Q. (People) Who can help maintaining the diagrams?
+Q. (People) Who can help maintain the diagrams?
 
-A. Software Architects?
+A. Software architects?
 
 - System interactions
 
-A. Software Engineers?
+A. Software engineers?
 
 - Component implementations
 
-A. Business Analysts?
+A. Business analysts?
 
-- Business Processes / System - Real World mapping
+- Business processes mapping to real world
 
 ---
 
@@ -92,27 +92,27 @@ A. If a SINGLE and small component is VERY complex, focus on the aspect the comp
 
 A. In general, diagrams should focus on one OR a few aspects of the systems - it provides abstractions
 
-- diagrams should never replace system specifications
+- Diagrams should never replace system specifications
 
 ---
 
 Q. (Methodologies) What diagrams?
 
-A. Context Diagrams
+A. Context diagrams
 
-A. State Diagrams
+A. State diagrams
 
-A. Sequence Diagrams
+A. Sequence diagrams
 
-A. Use Case Diagrams
+A. Use case diagrams
 
-A. Flow Charts
+A. Flow charts
 
 ## After a diagram is drawn, think about
 
-- (People) Who can help reviewing the diagrams?
+- (People) Who can help review the diagrams?
 - (Context) Can readers search the context?
 - (Context) Check typos
-- (Context) Avoid to have more than 50 nodes & associations
+- (Context) Avoid having more than 50 nodes and associations
 - (Context) Provide title if possible
 - (Context) Provide comments in CODE if necessary (Diagram as code)

@@ -1,64 +1,62 @@
-# Code Review <!-- omit in toc -->
+# Code review <!-- omit in toc -->
 
-## Why We Do Code Reviews
+## Why we do code reviews
 
 1. Identify and fix potential bugs or issues early
 2. Promote better code quality and maintainability
 3. Share knowledge across the team
 4. Ensure consistency in coding standards
 
-## First Principle
+## First principle
 
 Both **author** and **reviewers** need to work together
 
-## General Principles
+## General principles
 
 ### Author
 
-- include the ticket number in the commit message
+- Include the ticket number in the commit message
   - GitHub will link to the respective JIRA tickets
-- do a self review
-- comment to your pull request if necessary
+- Do a self review
+- Comment on your pull request if necessary
 
-- work with complex database queries
-  - request raw queries
-  - query execution plans
+- When working with complex database queries
+  - Request raw queries
+  - Request query execution plans
 
-- work with complex logics
-  - provide graphical illustrations
-  - be avoid to have lengthy description
+- When working with complex logic
+  - Provide graphical illustrations
+  - Avoid lengthy description
 
 ### Reviewer
 
-- approve working code ONLY
-- facilitate more good code
+- Approve working code only
+- Facilitate more good code
   - Do you understand the change?
-  - Do you THINK you can code a similar change?
-  - Do you THINK you can add features on top of this change applied?
+  - Do you think you can code a similar change?
+  - Do you think you can add features on top of this change?
 
-## Technical Guides
+## Technical guides
 
 This guide is specific to our team's practices and preferences.
 
-Check [Application Development](../how-we-develop/application-development.md) for coding standards
+For more information, see [Application Development](application-development.md) for coding standards and [Database Design](database-design.md) for database design guidelines
 
-Check [Database Design](../how-we-develop/database-design.md) for database design guidelines
-
-## PR Checklist
+## PR checklist
 
 Using a consistent template for pull requests improves review efficiency
 
-On each repository: add your template to `.github/PULL_REQUEST_TEMPLATE.md`
+On each repository, add your template to `.github/PULL_REQUEST_TEMPLATE.md`
 
-See our template [PR Checklist](../how-we-develop/pr-checklist.md)
+For more information, see [PR Checklist](pr-checklist.md)
 
 ## Reference
 
-- [SmartBear - Best Practices for Code Review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review "https://smartbear.com/learn/code-review/best-practices-for-peer-code-review")
-- [Google - Code Review Developer Guide](https://google.github.io/eng-practices/review "https://google.github.io/eng-practices/review")
-- [GitLab - Code Review Guidelines](https://docs.gitlab.com/ee/development/code_review.html "https://docs.gitlab.com/ee/development/code_review.html")
+- [SmartBear – Best practices for code review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review)
+- [Google – Code review developer guide](https://google.github.io/eng-practices/review)
+- [GitLab – Code review guidelines](https://docs.gitlab.com/ee/development/code_review.html)
 
-## Books Recommended
+## Books recommended
 
 - ["Looks Good To Me"](https://www.manning.com/books/looks-good-to-me) by Michael Lynch
-- [99 Bottles of OOP](https://sandimetz.com/99bottles "https://sandimetz.com/99bottles") by Sandi Metz and Katrina Owen
+- [99 Bottles of OOP](https://sandimetz.com/99bottles) by Sandi Metz and Katrina Owen
