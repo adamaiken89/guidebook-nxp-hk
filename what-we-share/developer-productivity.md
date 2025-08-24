@@ -3,6 +3,8 @@
 Table of Contents
 
 - [Fonts](#fonts)
+  - [Monospace fonts](#monospace-fonts)
+- [Nerd Fonts](#nerd-fonts)
 - [Terminal](#terminal)
   - [Plugins](#plugins)
 - [Git](#git)
@@ -11,13 +13,15 @@ Table of Contents
 
 ## Fonts
 
-Monospace fonts ensure consistent character width, improving code readability
+### Monospace fonts
+
+ensure consistent character width, improving code readability
 
 - [Monaspace](https://monaspace.githubnext.com/?fbclid=IwZXh0bgNhZW0CMTEAAR3EO3yFjT9oZzBcmbYgQ7dkhwHOFrXFaCvQpR525xZP11Z--8GXI3r4Yu4_aem_ZmFrZWR1bW15MTZieXRlcw "https://monaspace.githubnext.com/?fbclid=IwZXh0bgNhZW0CMTEAAR3EO3yFjT9oZzBcmbYgQ7dkhwHOFrXFaCvQpR525xZP11Z--8GXI3r4Yu4_aem_ZmFrZWR1bW15MTZieXRlcw")
 
 ![font-styles](./github-monospace.png)
 
-![font-styles](https://github.com/adamwan-nexplore/guidebook-nxp-hk/assets/124669872/c84e993a-4c08-47a9-9ebd-27484ed8bd8a)
+![font-styles](./github-ligature.png)
 
 - [Fira Code](https://github.com/tonsky/FiraCode "https://github.com/tonsky/FiraCode")
 
@@ -31,20 +35,27 @@ Monospace fonts ensure consistent character width, improving code readability
 
 ![font-styles](./vercel-geist.png)
 
+## Nerd Fonts
+
+bundle with glyphs (icons) for better terminal
+
+- [Nerd Fonts](https://www.nerdfonts.com "https://www.nerdfonts.com")
+
 ## Terminal
 
 Modern terminals offer syntax highlighting, split panes, clipboard integration, and command autocompletion
 
-- [zsh](https://www.zsh.org "https://www.zsh.org") - original, fast
-  - command + t (create tabs)
-  - command + shift + [ OR ] (move across tabs)
+- [ghostty](https://ghostty.org "https://ghostty.org")
+- [Tmux](https://github.com/tmux/tmux/wiki "https://github.com/tmux/tmux/wiki")
+- [iTerm2](https://iterm2.com "https://iterm2.com")
 - [Warp](https://www.warp.dev "https://www.warp.dev") - can split panes
   - command + d (split horizontally)
   - command + shift + d (split vertically)
   - command + option + navigation (<>^v) (move across panes)
   - `expand aliases as you type` (Alias expansion)
-- [Tmux](https://github.com/tmux/tmux/wiki "https://github.com/tmux/tmux/wiki")
-- [iTerm2](https://iterm2.com "https://iterm2.com")
+- [zsh](https://www.zsh.org "https://www.zsh.org") - original, fast
+  - command + t (create tabs)
+  - command + shift + [ OR ] (move across tabs)
 
 ### Plugins
 

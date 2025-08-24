@@ -201,6 +201,8 @@ Most of the images are soft-linked from the original plugin page
   - `@` - local symbol search
   - `#` - global symbol search
 
+- Alternatively, `cmd` + `shift` + `.` to list all the symbols
+
 ## Settings
 
 ```json

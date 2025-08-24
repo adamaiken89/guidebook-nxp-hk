@@ -12,8 +12,7 @@
 
 ## Node Version Manager
 
-- [n](https://github.com/tj/n "https://github.com/tj/n") (recommended)
-- [nvm](https://github.com/nvm-sh/nvm "https://github.com/nvm-sh/nvm")
+- [fnm](https://github.com/Schniz/fnm)
 
 ## DB - Postgres
 
@@ -33,6 +32,7 @@
 - [bat](https://github.com/sharkdp/bat)
 - [fzf](https://github.com/junegunn/fzf "https://github.com/junegunn/fzf")
 - [Github CLI](https://github.com/github/homebrew-gh "https://github.com/github/homebrew-gh")
+- [ghostty](https://ghostty.org "https://ghostty.org")
 - [Helm](https://helm.sh/docs/intro/install "https://helm.sh/docs/intro/install")
 - [jq](https://github.com/stedolan/jq "https://github.com/stedolan/jq")
 - [kubectl](https://kubernetes.io/docs/tasks/tools "https://kubernetes.io/docs/tasks/tools")
@@ -56,5 +56,5 @@
 - [Github Copilot](https://github.com/features/copilot "https://github.com/features/copilot")
 - [MS Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software")
 - [Postman](https://www.postman.com "https://www.postman.com")
-- [SonarQube(Docker Version)](https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker "https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker")
+- [SonarQube (Docker Version)](https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker "https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker")
 - [Terraform](https://www.terraform.io "https://www.terraform.io")
