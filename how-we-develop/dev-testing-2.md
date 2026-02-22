@@ -26,11 +26,11 @@ Verify things working as `EXPECTED`
 ## Simulating behaviours and practical definition
 
 - Stub
-  - Returns the SAME result regardless of INPUTS
+  - return the prepared result without running the business logic
 - Mock
-  - Returns the result by selected INPUTS (maybe also the number of times it has called)
+  - Returns the prepared result AND assert the targeted INPUTS (maybe also the number of times it has called) without running the business logic
 - Spy
-  - Check the number of calls of certain function
+  - Keep as how it works but asset the targeted inputs (maybe also the number of times it has called)
 
 - Quick Check
   - [Mocks aren't stubs](https://martinfowler.com/articles/mocksArentStubs.html)
@@ -51,7 +51,7 @@ Verify things working as `EXPECTED`
 
 - `When` test against the APIs
 - `Verify` the output and sometimes the cache hit
-- DO NOT mock ANY implementations other than configurations. if needed, DO NO WRITE
+- DO NOT mock ANY implementations other than configurations. if needed, DO NOT WRITE
 - Give you `confidence` on part of business logic, database query, cache
 - Tools: Jest, Supertest
 

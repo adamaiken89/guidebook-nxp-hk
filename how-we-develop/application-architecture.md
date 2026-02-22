@@ -9,8 +9,8 @@ Table of contents
 - [Types of component](#types-of-component)
   - [Core](#core)
   - [Core (II)](#core-ii)
-  - [Complimentary (I)](#complimentary-i)
-  - [Complimentary (II)](#complimentary-ii)
+  - [Complementary (I)](#complimentary-i)
+  - [Complementary (II)](#complimentary-ii)
 - [When to have a new](#when-to-have-a-new)
   - [Controller](#controller)
   - [Service](#service)
@@ -115,7 +115,7 @@ flowchart
 - create-message-request.dto.ts (single class)
 - create-message-response.dto.ts (single class)
 
-### Complimentary (I)
+### Complementary (I)
 
 - filename = resource name
 - might further group helpers / components if necessary
@@ -127,7 +127,7 @@ flowchart
 - messages.enums.ts (plural, multiple enums)
 - messages.constants.ts (plural, multiple constants)
 
-### Complimentary (II)
+### Complementary (II)
 
 - filename = same to the name of constant / enum / function inside
 

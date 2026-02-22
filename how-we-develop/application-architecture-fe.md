@@ -9,7 +9,7 @@ Table of contents
 - [Types of files](#types-of-files)
   - [Core – UI](#core--ui)
   - [Core – Business logic and dependencies](#core--business-logic-and-dependencies)
-  - [Complimentary](#complimentary)
+  - [Complementary](#complimentary)
 - [Design principles](#design-principles)
 - [Checklist](#checklist)
 - [Reference](#reference)
@@ -111,7 +111,7 @@ flowchart
   - send requests to APIs
   - file suffix: `-service.ts` or `-services.ts`
 
-### Complimentary
+### Complementary
 
 - utils
   - contains random calls
