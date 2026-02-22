@@ -1,28 +1,28 @@
 # Microservices <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
-- [Unpopular Opinion](#unpopular-opinion)
+- [Unpopular opinion](#unpopular-opinion)
 - [Introduction](#introduction)
 - [~~Buzzwords~~ Characteristics](#buzzwords-characteristics)
-- [Relationship with Software-oriented Architecture](#relationship-with-software-oriented-architecture)
+- [Relationship with software-oriented architecture](#relationship-with-software-oriented-architecture)
 - [Comparison](#comparison)
-- [Beauty \& Ugly](#beauty--ugly)
-- [Service Boundary](#service-boundary)
+- [Beauty and ugly](#beauty-and-ugly)
+- [Service boundary](#service-boundary)
   - [Coupling](#coupling)
-- [Communication Protocols](#communication-protocols)
+- [Communication protocols](#communication-protocols)
   - [Ideally](#ideally)
   - [Choices](#choices)
 - [Reference](#reference)
 
-## Unpopular Opinion
+## Unpopular opinion
 
-One new system should start from monolith unless you are 100% sure you have enough engineers and [C10k](https://en.wikipedia.org/wiki/C10k_problem "https://en.wikipedia.org/wiki/C10k_problem") traffic when you launch the system
+Start with a monolith unless you are certain you have enough engineers and [C10k](https://en.wikipedia.org/wiki/C10k_problem) traffic at launch
 
 ## Introduction
 
-- Service - an application processes & returns information to another application
-- Microservices - independently deployable services (Boundary)
+- **Service** – An application that processes and returns information to another application
+- **Microservices** – Independently deployable services (by boundary)
 
 ## ~~Buzzwords~~ Characteristics
 
@@ -31,51 +31,51 @@ One new system should start from monolith unless you are 100% sure you have enou
 - Size - meaningless
 - Flexibility / Alignment of Architecture & Organization - reduce Work Friction
 
-## Relationship with Software-oriented Architecture
+## Relationship with software-oriented architecture
 
-- The alternative approach to Monolithic architecture
-- Multiple services vs Big-bang service
-- Microservices is a collection of opinionated practices to do SOA `well`
+- The alternative to monolithic architecture
+- Multiple services vs big-bang service
+- Microservices are a set of opinionated practices for doing SOA well
 
 ## Comparison
 
 - Monolith
-  - Big Bang (Can be Bad)
-  - Modular Monolith
+  - Big bang (can be bad)
+  - Modular monolith
 - SOA
-  - Distributed Monolith (Bad)
+  - Distributed monolith (bad)
   - Microservices
 
-## Beauty & Ugly
+## Beauty and ugly
 
-- Clear Boundary
+- Clear boundary
 
-  - O Mature Production to fit the scaling & organization needs
-  - X Startup / MVP / New Projects
+  - ✓ Mature production that fits scaling and organisation needs
+  - ✗ Startup / MVP / new projects
 
-- More Services
-  - O Big Teams -> Autonomous teams can work concurrently
-  - X Small Teams -> Same piece of work need to do repeatedly
+- More services
+  - ✓ Large teams – autonomous teams can work in parallel
+  - ✗ Small teams – same work repeated across services
 
-## Service Boundary
+## Service boundary
 
-- Define service boundary is VERY hard
-- It requires A LOT OF business validation to seek for the correct one
-- DO NOT strive for CLEAR boundary first
-- ALWAYS strive for CLEAR nature of each level
+- Defining service boundaries is very hard
+- It requires a lot of business validation to find the right one
+- Do not strive for a clear boundary first
+- Always strive for a clear nature at each level
 
 ### Coupling
 
-- Domain coupling (Lowest)
-  - consume functionality from another independent service
-- Pass-Through coupling
-  - consume functionality from another independent service through an immediate service
-- Common Coupling
-  - shared data, e.g. flipping global state
-- Content Coupling (Highest)
-  - shared business logic together
+- Domain coupling (lowest)
+  - Consume functionality from another independent service
+- Pass-through coupling
+  - Consume functionality from another service via an intermediate service
+- Common coupling
+  - Shared data (e.g. flipping global state)
+- Content coupling (highest)
+  - Shared business logic
 
-## Communication Protocols
+## Communication protocols
 
 ### Ideally
 
@@ -87,17 +87,17 @@ One new system should start from monolith unless you are 100% sure you have enou
 
 ### Choices
 
-- Remote Procedural Calls
+- Remote procedural calls
   - SOAP
   - gRPC
 - REST
   - Richardson Maturity Model Level 2
-  - JSON::API -> HATEOAS ? -> Too much?
+  - JSON:API → HATEOAS? → Too much?
 - GraphQL
-- Message Broker
-  - webhook?
+- Message broker
+  - Webhook?
 
 ## Reference
 
-- [Fallacies of Distributed Computing](https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing "https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing")
-- [Building Microservices](https://www.oreilly.com/library/view/building-microservices-2nd/9781492034018 "https://www.oreilly.com/library/view/building-microservices-2nd/9781492034018")
+- [Fallacies of distributed computing](https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing)
+- [Building Microservices](https://www.oreilly.com/library/view/building-microservices-2nd/9781492034018)

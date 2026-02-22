@@ -1,4 +1,4 @@
-# Software Engineer Technical Challenge (Frontend & Backend)
+# Software engineer technical challenge (Frontend and Backend)
 
 ## Description
 
@@ -6,12 +6,12 @@ As a user, I want to use a web-based to-do list application to note what I have 
 
 ## Requirements
 
-### User Requirements
+### User requirements
 
-- Users should be able to create, view, update and delete records in to-do list
+- Users should be able to create, view, update and delete records in the to-do list
 - You are free to design the UI
 
-### Technical Requirements
+### Technical requirements
 
 - It must be a web application
 - It must be production-ready
@@ -24,22 +24,22 @@ As a user, I want to use a web-based to-do list application to note what I have 
 
   - It must be dockerized
   - It must store the data in database
-  - You should use `Node JS 18` with `Typescript 5` in strict mode
+  - You should use Node.js 24 with TypeScript 5 in strict mode
 
   #### Frontend
 
   - It must be a Single Page Application
-  - You should use `Typescript 5` in strict mode
+  - You should use TypeScript 6 in strict mode
   - You should have a proper state management design
 
-### Bonus Points
+### Bonus points
 
 - (Junior) Automated tests
 - Traceability
 - Realtime subscriptions
 - Any other additional features (Please specify)
 
-## Assessment Criteria
+## Assessment criteria
 
 - A functional App
 - Easy-to-follow implementation

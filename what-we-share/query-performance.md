@@ -1,19 +1,19 @@
-# Introduction to Query Performance <!-- omit in toc -->
+# Introduction to query performance <!-- omit in toc -->
 
 ## on PostgreSQL <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
-- [What will cover](#what-will-cover)
-- [Good Performance](#good-performance)
+- [What we will cover](#what-we-will-cover)
+- [Good performance](#good-performance)
 - [Principles](#principles)
 - [Agenda](#agenda)
-- [Configurations \& Tooling](#configurations--tooling)
+- [Configurations and tooling](#configurations-and-tooling)
 - [Table Schemas](#table-schemas)
 - [Queries](#queries)
-  - [How does a database engine process queries](#how-does-a-database-engine-process-queries)
+  - [How does a database engine process a query](#how-does-a-database-engine-process-a-query)
   - [Common mistakes](#common-mistakes)
-  - [What should know](#what-should-know)
+  - [What you should know](#what-you-should-know)
 - [Indices](#indices)
   - [The Nature](#the-nature)
   - [EXPLAIN \& Query Plan](#explain--query-plan)
@@ -28,14 +28,14 @@ Table of Contents
   - [No Database queries](#no-database-queries)
 - [Reference](#reference)
 
-## What will cover
+## What we will cover
 
-- Management Models
+- Management models
 
   - OLTP (Online Transaction Processing)
-    - store and query data
+    - Store and query data
   - ~~OLAP (Online Analytical Processing)~~
-    - report the summary of data, for planning and management
+    - Report and summarise data for planning and management
 
 - Databases
   - Postgres
@@ -48,7 +48,7 @@ Table of Contents
   - ~~AWS~~
   - ~~GCP~~
 
-## Good Performance
+## Good performance
 
 1. `Good Enough` Number of Concurrent Connections
 2. No Always-Slow Queries
@@ -72,7 +72,7 @@ Table of Contents
    - optimistic lock - concurrent read is allowed; write is not allowed
    - pessimistic lock - concurrent read nor write allowed
 
-> Advanced Topic: [Locks, Latches, Enqueues and Mutex](https://minervadb.xyz/postgresql-locks-latches-enqueues-and-mutex "https://minervadb.xyz/postgresql-locks-latches-enqueues-and-mutex")
+> Advanced topic: [Locks, latches, enqueues and mutex](https://minervadb.xyz/postgresql-locks-latches-enqueues-and-mutex)
 
 ## Agenda
 
@@ -83,16 +83,16 @@ Table of Contents
 5. Monitoring
 6. To be Extreme
 
-## Configurations & Tooling
+## Configurations and tooling
 
-- [PgBouncer](https://www.pgbouncer.org "https://www.pgbouncer.org")
-  - Manage connections efficiently
-  - Azure Flexible Server provides the integration of PgBouncer as an [addon](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-pgbouncer "https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-pgbouncer")
-- [PgTune](https://pgtune.leopard.in.ua "https://pgtune.leopard.in.ua")
-  - Optimize Postgres configuration file according to the hardware specification
-- [Performance Insights](https://learn.microsoft.com/en-us/azure/postgresql/single-server/concepts-query-performance-insight "https://learn.microsoft.com/en-us/azure/postgresql/single-server/concepts-query-performance-insight")
+- [PgBouncer](https://www.pgbouncer.org)
+  - Manages connections efficiently
+  - Azure Flexible Server offers PgBouncer as an [add-on](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-pgbouncer)
+- [PgTune](https://pgtune.leopard.in.ua)
+  - Tunes PostgreSQL configuration for your hardware
+- [Performance Insights](https://learn.microsoft.com/en-us/azure/postgresql/single-server/concepts-query-performance-insight)
 
-  - All query statistics are stored in schema `azure_sys` - check [MS Learn - Postgres to identify slow queries](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/how-to-identify-slow-queries "https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/how-to-identify-slow-queries")
+  - Query statistics are in schema `azure_sys`. See [Identify slow queries](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/how-to-identify-slow-queries)
 
   ```sql
   SELECT
@@ -110,9 +110,9 @@ Table of Contents
   LIMIT 10 -- change top N based on preferences;
   ```
 
-> Check [Azure Question](https://techcommunity.microsoft.com/t5/azure-database-support-blog/how-to-get-the-query-text-of-azure-database-for-postgresql/ba-p/3233322 "https://techcommunity.microsoft.com/t5/azure-database-support-blog/how-to-get-the-query-text-of-azure-database-for-postgresql/ba-p/3233322")
+> See [Azure question](https://techcommunity.microsoft.com/t5/azure-database-support-blog/how-to-get-the-query-text-of-azure-database-for-postgresql/ba-p/3233322)
 
-## Table Schemas
+## Table schemas
 
 - Normalization
 
@@ -125,12 +125,12 @@ Table of Contents
 
 ## Queries
 
-### How does a database engine process queries
+### How does a database engine process a query
 
 1. Whether the query plan has cached, if yes, use the query plan
    - What developers can do: Make sure the query plans can be re-used as much as possible
 2. Analyze the query
-   - What developers can do: Be avoid to write complicated queries
+   - What developers can do: Avoid writing complicated queries
 3. Decide the query plan (Relational Algebra)
    - The Execution Plan Optimizer of Postgres is `Cost-based`, NOT `Rule-based`
    - What developers can do: Design the queries that can use the indices
@@ -139,9 +139,9 @@ Table of Contents
 
 ### Common mistakes
 
-1. Include non-[DML (Data Manipulation Language)](https://en.wikipedia.org/wiki/Data_manipulation_language "https://en.wikipedia.org/wiki/Data_manipulation_language") in a single Transaction
+1. Include non-[DML (Data Manipulation Language)](https://en.wikipedia.org/wiki/Data_manipulation_language) in a single transaction
    - Always-Slow Queries on itself, Randomly-Slow Queries
-   - Include Queries are purely to fetch data
+   - Including queries that are purely to fetch data
    - Include long running function calls NOT RELATED to database
      - send emails
      - send to service bus
@@ -151,7 +151,7 @@ Table of Contents
    - growing tables
      - with `OR` and `UNION`
      - module tables without `limit`
-3. [N+1 Queries](https://docs.sentry.io/product/issues/issue-details/performance-issues/n-one-queries "https://docs.sentry.io/product/issues/issue-details/performance-issues/n-one-queries")
+3. [N+1 queries](https://docs.sentry.io/product/issues/issue-details/performance-issues/n-one-queries)
 
    - Affect Concurrent Connections, Randomly-Slow Queries
    - while fetching data from the grand-children tables (companies -> projects -> records)
@@ -189,35 +189,35 @@ Table of Contents
    - infix search is slow
    - postfix search is slow
 
-> [Optimizations with Full-Text Search in PostgreSQL](https://www.alibabacloud.com/blog/optimizations-with-full-text-search-in-postgresql_595339 "https://www.alibabacloud.com/blog/optimizations-with-full-text-search-in-postgresql_595339")
+> [Optimizations with full-text search in PostgreSQL](https://www.alibabacloud.com/blog/optimizations-with-full-text-search-in-postgresql_595339)
 
-### What should know
+### What you should know
 
-0. [Query Plan](https://thoughtbot.com/blog/reading-an-explain-analyze-query-plan "https://thoughtbot.com/blog/reading-an-explain-analyze-query-plan")
-1. Be avoid to query with complicated clauses that requires `Full Table Scan` (aka `Sequential Scan`) on several tables
+0. [Query plan](https://thoughtbot.com/blog/reading-an-explain-analyze-query-plan)
+1. Avoid querying with complicated clauses that require `Full Table Scan` (aka `Sequential Scan`) on several tables
 2. Be aware of queries on Critical Tables (User Table, `Modules` Tables)
 3. For each query, indices should be used for tables > 1k records
 
 ## Indices
 
-### The Nature
+### The nature
 
-- Indices are a separate store that can help running the queries faster (no clustered indices support in PG)
+- Indices are a separate store that can help run the queries faster (no clustered indices support in PG)
 
-- Good - Make some DDL queries faster while it makes a small portions of DDL queries slower
+- Good - Make some DDL queries faster while it makes a small portion of DDL queries slower
 - Bad - Require more storage, DML queries slower
 
-### EXPLAIN & Query Plan
+### EXPLAIN and query plan
 
 - IF you are unsure how the query performs, try `EXPLAIN` or `EXPLAIN ANALYZE`
 
-#### How to READ Query Plan
+#### How to read a query plan
 
-- [Scan Nodes](https://pganalyze.com/docs/explain/scan-nodes "https://pganalyze.com/docs/explain/scan-nodes")
+- [Scan nodes](https://pganalyze.com/docs/explain/scan-nodes)
 
-> Learn more on `Recheck Cond` [[1]](https://stackoverflow.com/questions/50959814/what-does-recheck-cond-in-explain-result-mean "https://stackoverflow.com/questions/50959814/what-does-recheck-cond-in-explain-result-mean") [[2]](https://dba.stackexchange.com/questions/106264/recheck-cond-line-in-query-plans-with-a-bitmap-index-scan "https://dba.stackexchange.com/questions/106264/recheck-cond-line-in-query-plans-with-a-bitmap-index-scan")
+> Learn more on `Recheck Cond`: [1](https://stackoverflow.com/questions/50959814/what-does-recheck-cond-in-explain-result-mean), [2](https://dba.stackexchange.com/questions/106264/recheck-cond-line-in-query-plans-with-a-bitmap-index-scan)
 
-#### The Concept
+#### The concept
 
 - Selectivity
   - on `WHERE clause`, the degree of how much data can take out
@@ -228,13 +228,13 @@ Table of Contents
 
 - Learn more about [Selectivity & Cardinality](https://minervadb.xyz/selectivity-and-cardinality-estimations-in-postgresql)
 
-#### Index Types
+#### Index types
 
 - `B-tree` use by default - O(log n)
 - `Hash Index` could be a good choice UNDER a few circumstances - O(1)
 - `GIST & GIN` for JSON data / Full Text Search
 
-> Learn more on `Hash Index` [[1]](https://dba.stackexchange.com/questions/212685/how-is-it-possible-for-hash-index-not-to-be-faster-than-btree-for-equality-looku "https://dba.stackexchange.com/questions/212685/how-is-it-possible-for-hash-index-not-to-be-faster-than-btree-for-equality-looku") [[2]](https://www.cybertec-postgresql.com/en/postgresql-hash-index-performance "https://www.cybertec-postgresql.com/en/postgresql-hash-index-performance")
+> Learn more on `Hash Index`: [1](https://dba.stackexchange.com/questions/212685/how-is-it-possible-for-hash-index-not-to-be-faster-than-btree-for-equality-looku), [2](https://www.cybertec-postgresql.com/en/postgresql-hash-index-performance)
 
 #### Micro-optimization
 
@@ -252,7 +252,7 @@ SELECT * FROM projects WHERE SUBSTRING(directory, 0, 6) = '00123>';
 CREATE INDEX IF NOT EXISTS project_directory_idx ON "projects"(SUBSTRING(directory, 0, 6));
 ```
 
-#### Good Use of Indices
+#### Good use of indices
 
 - `Sequential Scan` is fine for small tables (< 1000 records)
 - Otherwise, most of the queries (e.g. 80%) should be marked with `Index Scan` OR / AND `Index-Only Scan` in the query plans
@@ -262,13 +262,13 @@ CREATE INDEX IF NOT EXISTS project_directory_idx ON "projects"(SUBSTRING(directo
 - Alerts on Database Server Resource Usage
 - Alerts to slow queries
 
-## To be Extreme
+## To be extreme
 
-### [No code](https://github.com/kelseyhightower/nocode "https://github.com/kelseyhightower/nocode")
+### [No code](https://github.com/kelseyhightower/nocode)
 
 > No code is the best way to write secure and reliable applications. Write nothing; deploy nowhere.
 
-### No Database queries
+### No database queries
 
 > No queries is the best way to make the database performing good.
 
@@ -276,14 +276,14 @@ CREATE INDEX IF NOT EXISTS project_directory_idx ON "projects"(SUBSTRING(directo
 - Cache the result on application side
 - Do not store static configuration data
   - store in the services providing `strong consistency`
-    - [S3](https://aws.amazon.com/tw/s3/consistency "https://aws.amazon.com/tw/s3/consistency")
-    - [Blob storage](https://learn.microsoft.com/en-us/azure/storage/blobs/concurrency-manage "https://learn.microsoft.com/en-us/azure/storage/blobs/concurrency-manage")
+    - [S3](https://aws.amazon.com/tw/s3/consistency)
+    - [Blob storage](https://learn.microsoft.com/en-us/azure/storage/blobs/concurrency-manage)
 
 > Only necessary queries to Master Database is the best way to make the database performing good
 
 ## Reference
 
-- [Awesome Postgres](https://github.com/dhamaniasad/awesome-postgres "https://github.com/dhamaniasad/awesome-postgres")
-- [SQL Performance Explained](https://sql-performance-explained.com "https://sql-performance-explained.com")
-- [Use the Index, Luke](https://use-the-index-luke.com "https://use-the-index-luke.com")
-- [Percona PostgreSQL Blog](https://www.percona.com/blog/category/postgresql "https://www.percona.com/blog/category/postgresql")
+- [Awesome Postgres](https://github.com/dhamaniasad/awesome-postgres)
+- [SQL Performance Explained](https://sql-performance-explained.com)
+- [Use the Index, Luke](https://use-the-index-luke.com)
+- [Percona PostgreSQL Blog](https://www.percona.com/blog/category/postgresql)

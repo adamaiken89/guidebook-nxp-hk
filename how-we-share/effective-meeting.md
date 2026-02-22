@@ -1,4 +1,4 @@
-# Effective Meeting <!-- omit in toc -->
+# Effective meeting <!-- omit in toc -->
 
 - [Objectives](#objectives)
 - [Before the meeting](#before-the-meeting)
@@ -11,7 +11,7 @@
 - [During the meeting](#during-the-meeting)
 - [After the meeting](#after-the-meeting)
   - [Conclusion](#conclusion)
-  - [Action Plan](#action-plan)
+  - [Action plan](#action-plan)
 - [Reference](#reference)
 
 ## Objectives
@@ -43,13 +43,13 @@ Be direct and clear
 
 Ensure the meeting does not disrupt the normal work schedule
 
-- in the middle of work time :x:
-  - halfway through
-- very late in the day :x:
-  - overrun will cause people work overtime
-- before lunchtime :o:
-- after lunchtime :o:
-- near the start of the day :o:
+- In the middle of work time :x:
+  - Halfway through
+- Very late in the day :x:
+  - Overrun will cause people to work overtime
+- Before lunchtime :o:
+- After lunchtime :o:
+- Near the start of the day :o:
 
 ### Good invitation notes
 
@@ -58,7 +58,7 @@ Include the meeting content
 - An agenda
 - Possible outcomes
 - Meeting materials (highly recommended)
-  - documents / PowerPoints
+  - Documents or slides
 
 ### Relevant participants
 
@@ -69,8 +69,8 @@ Include the meeting content
 
 The most ideal duration of the meeting is around 30 ~ 60 mins :blush:
 
-- Be avoid to have meeting longer than 1 hour :tired_face:
-- Always prefer multiple short sessions instead :fast_forward:
+- Avoid meetings longer than 1 hour :tired_face:
+- Prefer multiple short sessions instead :fast_forward:
 
 ## During the meeting
 
@@ -88,7 +88,7 @@ A conclusion/summary should often be sent after the meeting
 
 - If there is no conclusion / summary, this meeting might not be necessary
 
-### Action Plan
+### Action plan
 
 Specify clearly
 
@@ -98,4 +98,4 @@ Specify clearly
 
 ## Reference
 
-- [The Art of Leadership: Small Things, Done Well](https://www.oreilly.com/library/view/the-art-of/9781492045687 "https://www.oreilly.com/library/view/the-art-of/9781492045687")
+- [The Art of Leadership: Small Things, Done Well](https://www.oreilly.com/library/view/the-art-of/9781492045687)

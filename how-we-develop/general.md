@@ -8,26 +8,26 @@
 
 You should consider tidy up the code at the same time you submit a change.
 
-Like
+For example:
 
-- extract constants
-- extract enums
-- name some complicated anonymous functions
-- leave some application logs
-- tidy up the content of application log
+- Extract constants
+- Extract enums
+- Name complicated anonymous functions
+- Leave application logs where useful
+- Tidy up the content of application logs
 
 ### Deliver your change with quality and confidence
 
 `Write more pure functions and automated tests`
 
-- `functions` expects that inputs and outputs are always present.
-- `pure` describes a function that will not change those `non-outputs`. In JS/TS, be aware of `Promise` and `async/await`, reading current time, or generating some random stuff.
+- `functions` expect that inputs and outputs are always present
+- `pure` describes a function that does not change non-outputs. In JS/TS, be aware of `Promise`, `async/await`, reading current time, or generating random values
 
-### Development Methodology
+### Development methodology
 
-We follow [Scrum](scrum.md) with a [lean](../what-we-share/lean.md) mindset.
+We follow [Scrum](scrum.md) with a [lean](../what-we-share/lean.md) mindset
 
-### Development Flow
+### Development flow
 
 ```mermaid
 stateDiagram-v2
@@ -81,6 +81,6 @@ stateDiagram-v2
 
 ## Resources
 
-- [Functional-light Javascript](https://github.com/getify/Functional-Light-JS "https://github.com/getify/Functional-Light-JS")
-- [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS "https://github.com/getify/You-Dont-Know-JS")
-- [O'Reilly for Public Libraries](https://www.hkpl.gov.hk/tc/e-resources/e-books/disclaimer/180265/o-reilly-for-public-libraries "https://www.hkpl.gov.hk/tc/e-resources/e-books/disclaimer/180265/o-reilly-for-public-libraries")
+- [Functional-light JavaScript](https://github.com/getify/Functional-Light-JS)
+- [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
+- [O'Reilly for Public Libraries](https://www.hkpl.gov.hk/tc/e-resources/e-books/disclaimer/180265/o-reilly-for-public-libraries)

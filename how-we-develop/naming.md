@@ -1,31 +1,31 @@
 # Naming <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Introduction](#introduction)
 - [Variables](#variables)
 - [Functions](#functions)
-  - [Interact with databases / cache](#interact-with-databases--cache)
+  - [Interact with databases and cache](#interact-with-databases--cache)
   - [Transform data from record](#transform-data-from-record)
-  - [Fetch Records from list](#fetch-records-from-list)
-  - [Async Job Creation](#async-job-creation)
+  - [Fetch records from list](#fetch-records-from-list)
+  - [Async job creation](#async-job-creation)
   - [Validation](#validation)
 - [Reference](#reference)
 
 ## Introduction
 
-- It is a very hard topic in COMPUTER SCIENCE. Here is the recommendation based on my experience. Heavily inspired by the conventions from Ruby on Rails.
-  > There are only two hard things in Computer Science: cache invalidation and naming things -- Phil Karlton
-- Always name the field which is within `local scope`. Do not refer to the original arguments called.
-- Be avoid to use `type` because in `TypeScript` it is too common
+- Naming is a well-known hard topic in computer science. These recommendations are based on experience and inspired by Ruby on Rails conventions
+  > There are only two hard things in Computer Science: cache invalidation and naming things. — Phil Karlton
+- Always name fields within local scope; do not refer to the original argument names
+- Avoid using `type` because it is a reserved concept in TypeScript
 - Assume the variable is `data`
 
 ## Variables
 
-- before validation `rawData`
-- after validation `data`
-- after updated `newData`
-- comparison from logs `newData` & `originalData`
+- Before validation: `rawData`
+- After validation: `data`
+- After update: `newData`
+- Comparison from logs: `newData` and `originalData`
 
 ## Functions
 
@@ -36,7 +36,7 @@ Table of Contents
 - `updateSomething`
 - `createSomething`
 
-Very confusing part
+Common confusion:
 
 - `get` vs `fetch` vs `find`
 
@@ -44,11 +44,11 @@ Very confusing part
 
 - `transformSomething`
 
-### Fetch Records from list
+### Fetch records from list
 
 - `fetchSomething`
 
-### Async Job Creation
+### Async job creation
 
 - `doSomethingLater`
 
@@ -59,5 +59,5 @@ Very confusing part
 
 ## Reference
 
-- [TwoHardThings](https://martinfowler.com/bliki/TwoHardThings.html "https://martinfowler.com/bliki/TwoHardThings.html")
-- [Linguistic Anti-patterns](https://www.linguistic-antipatterns.com/?tab=%22Confusable-methods%22 "https://www.linguistic-antipatterns.com/?tab=%22Confusable-methods%22")
+- [Two hard things](https://martinfowler.com/bliki/TwoHardThings.html)
+- [Linguistic anti-patterns](https://www.linguistic-antipatterns.com/?tab=%22Confusable-methods%22)

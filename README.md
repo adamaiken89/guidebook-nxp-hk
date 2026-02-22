@@ -1,21 +1,21 @@
-# A guidebook for Nexplore HK Projects <!-- omit in toc -->
+# A guidebook for NEXPLORE HK projects <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Who we are](#who-we-are)
 - [What we do](#what-we-do)
 - [What we use](#what-we-use)
 - [How we support our clients](#how-we-support-our-clients)
 - [How we develop](#how-we-develop)
-  - [Development Cycle](#development-cycle)
-  - [Engineering Practices](#engineering-practices)
+  - [Development cycle](#development-cycle)
+  - [Engineering practices](#engineering-practices)
 - [How we learn and share](#how-we-learn-and-share)
 - [How we hire](#how-we-hire)
   - [Assignments](#assignments)
 
 ## Who we are
 
-[NEXPLORE](https://www.nexplore.com "https://www.nexplore.com") is a software innovation leader that understands how the construction industry really works. With the help of our partners at [HOCHTIEF](https://www.hochtief.de "https://www.hochtief.de"), we build tailor-made technologies for the modern-day job site.
+[NEXPLORE](https://www.nexplore.com) is a software innovation leader that understands how the construction industry really works. With the help of our partners at [HOCHTIEF](https://www.hochtief.de), we build tailor-made technologies for the modern-day job site.
 
 ## What we do
 
@@ -49,7 +49,7 @@ And you know how we communicate between engineers and stakeholders.
 - [Application Architecture (React)](how-we-develop/application-architecture-fe.md)
 - [Application Development](how-we-develop/application-development.md)
 
-### Development Cycle
+### Development cycle
 
 - [ChatOps](how-we-develop/chatops.md)
 - [Code Review](how-we-develop/code-review.md)
@@ -62,14 +62,14 @@ And you know how we communicate between engineers and stakeholders.
 - [Scrum](how-we-develop/scrum.md)
   - [Backlog Refinement](how-we-develop/backlog-refinement.md)
 
-### Engineering Practices
+### Engineering practices
 
 - [Application Logging](how-we-develop/app-log.md)
 - [Developer Testing (1) - Introduction and Patterns](how-we-develop/dev-testing.md)
 - [Developer Testing (2) - Strategies](how-we-develop/dev-testing-2.md)
 - [Developer Testing (3) - Pitfalls](how-we-develop/dev-testing-3.md)
 - [Diagram as Code](how-we-develop/diagram-as-code.md)
-- [Naming](https://github.com/adamwan-nexplore/guidebook-nxp-hk/blob/main/how-we-develop/naming.md)
+- [Naming](how-we-develop/naming.md)
 - [NestJS](how-we-develop/nestjs.md)
 - [Smoke Tests](how-we-develop/smoke-tests.md)
 - [Software Visualization](how-we-develop/software-visualization.md)
@@ -83,9 +83,9 @@ You know how to learn from others, provide feedback and share what your insights
 - [30-30 Meeting](how-we-share/30-30.md)
 - [Backend Catch-up](how-we-share/backend-catch-up.md)
 - [Effective Meeting](how-we-share/effective-meeting.md)
-- Technology & Product Reviews
+- Technology and product reviews
 
-Catch-up Material
+Catch-up material
 
 - [Connection Pool on Postgres](what-we-share/connection-pool-in-postgres.md)
 - [Data Migration](what-we-share/data-migration.md)
@@ -104,7 +104,7 @@ Catch-up Material
 You know how to evaluate candidates applying for engineering roles.
 
 - [Job Openings](https://hk.jobsdb.com/hk/search-jobs/nexplore/1)
-- [The Process](https://github.com/adamwan-nexplore/guidebook-nxp-hk/blob/main/how-we-hire/hiring-engineers.md)
+- [The Process](how-we-hire/hiring-engineers.md)
 
 ### Assignments
 

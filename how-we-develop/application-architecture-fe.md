@@ -1,16 +1,16 @@
-# Application Architecture on Frontend <!-- omit in toc -->
+# Application architecture on frontend <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Overview](#overview)
 - [Purpose](#purpose)
 - [Constraints](#constraints)
 - [Recommendations](#recommendations)
-- [Types of Files](#types-of-files)
-  - [Core - UI](#core---ui)
-  - [Core - Business Logic \& Dependencies](#core---business-logic--dependencies)
+- [Types of files](#types-of-files)
+  - [Core – UI](#core--ui)
+  - [Core – Business logic and dependencies](#core--business-logic-and-dependencies)
   - [Complimentary](#complimentary)
-- [Design Principles](#design-principles)
+- [Design principles](#design-principles)
 - [Checklist](#checklist)
 - [Reference](#reference)
 
@@ -68,16 +68,16 @@ flowchart
 
 ## Constraints
 
-- Be avoid to cross import constants, enums, types and interfaces
+- Avoid cross-importing constants, enums, types and interfaces
 
 ## Recommendations
 
 - Always write unit tests for helper files
 - Consider write widget tests for component files
 
-## Types of Files
+## Types of files
 
-### Core - UI
+### Core – UI
 
 - pages
   - `UI` imported to routes
@@ -97,7 +97,7 @@ flowchart
   - array of route `components`
   - file suffix: `-routes.tsx`
 
-### Core - Business Logic & Dependencies
+### Core – business logic and dependencies
 
 - hooks
   - single custom hook `function`
@@ -126,9 +126,9 @@ flowchart
 
 <!-- ## When to have a new -->
 
-## Design Principles
+## Design principles
 
-- Functional Paradigms
+- Functional paradigms
 - Hexagonal Architecture
 
 ## Checklist
@@ -140,5 +140,5 @@ flowchart
 
 ## Reference
 
-- [react.dev - Describing the UI](https://react.dev/learn/describing-the-ui "https://react.dev/learn/describing-the-ui")
-- [react.dev - Escape Hatches](https://react.dev/learn/escape-hatches "https://react.dev/learn/escape-hatches")
+- [react.dev – Describing the UI](https://react.dev/learn/describing-the-ui)
+- [react.dev – Escape hatches](https://react.dev/learn/escape-hatches)

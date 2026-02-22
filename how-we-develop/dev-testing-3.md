@@ -1,6 +1,6 @@
-# Developer Testing (3) - Pitfalls <!-- omit in toc -->
+# Developer testing (3) – Pitfalls <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Generate instant feedback by tests](#generate-instant-feedback-by-tests)
 - [Protectiveness](#protectiveness)
@@ -13,12 +13,12 @@ Table of Contents
 
 - There are a lot of different types of tests
 - To write developer tests:
-- the tests should
-  - provide instant feedback on any change
-  - be simple
-  - be straight forward
-  - be handy without a lot of dependencies
-- i.e. integration tests on developer tests often require real database setup
+- The tests should
+  - Provide instant feedback on any change
+  - Be simple
+  - Be straightforward
+  - Be handy without many dependencies
+- Integration tests for developer tests often require a real database setup
 
 ## Protectiveness
 
@@ -109,7 +109,7 @@ describe('#getAnimalData', () => {
 
 ## Deterministic
 
-- Some SUTs are non-deterministic at nature.
+- Some SUTs are non-deterministic by nature
 - If just a small portion of the business logic, ignore it / test in a high level
 - If affects most parts, DO not test it / refactor the code and take out the non-deterministic part
 
@@ -197,5 +197,5 @@ describe('#getAnimalData', () => {
 
 ## Reference
 
-- [Developer Testing](https://developertesting.rocks "https://developertesting.rocks")
-- [Development Testing](https://en.wikipedia.org/wiki/Development_testing "https://en.wikipedia.org/wiki/Development_testing")
+- [Developer Testing](https://developertesting.rocks)
+- [Development testing](https://en.wikipedia.org/wiki/Development_testing)

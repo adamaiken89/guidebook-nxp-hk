@@ -2,10 +2,10 @@
 
 ## What is Cursor?
 
-[Cursor](https://www.cursor.com "https://www.cursor.com") is a code editor built on VSCode with AI. You can let Cursor generate code for you with simple instructions.
+[Cursor](https://www.cursor.com) is a code editor built on VS Code with AI. You can have Cursor generate code from simple instructions.
 
 Be careful!\
-It is a VERY new tool. Today is 17th April 2025 and the version is `0.48.9`.
+It is a VERY new tool. Today is 23 February 2026 and the version is `2.5.17`.
 
 ## What it can do
 
@@ -28,7 +28,7 @@ Nearly everything VSCode could offer, and a couple of code generation & executio
 
 ![Do it yourself!](cursor-do-it-yourself.png)
 
-## What is an Agent Mode
+## What is Agent mode
 
 Agent Mode in Cursor is an advanced AI feature that allows the AI to take more proactive actions in your codebase. When enabled, the AI can:
 
@@ -41,7 +41,7 @@ Agent Mode in Cursor is an advanced AI feature that allows the AI to take more p
 
 This mode is particularly useful for complex tasks that require multiple steps or deep understanding of your codebase.
 
-## Refine the answer by Context
+## Refine the answer by context
 
 Cursor's AI is designed to provide context-aware responses by:
 
@@ -49,7 +49,7 @@ Cursor's AI is designed to provide context-aware responses by:
 
 ## What is MCP
 
-[MCP](https://modelcontextprotocol.io) (Model Control Protocol) is a Open Protocol. LLM supports MCP can interact with **services** and **data sources** that support MCP directly
+[MCP](https://modelcontextprotocol.io) (Model Context Protocol) is an open protocol. LLMs that support MCP can interact with **services** and **data sources** that support MCP
 
 Therefore, we can ask Cursor to perform tasks automatically & autonomously. What we need to do is provide **GOOD context**
 
@@ -58,17 +58,14 @@ Therefore, we can ask Cursor to perform tasks automatically & autonomously. What
 MCP does not support Authentication natively\
 We need to work on it separately (e.g. playwright?)
 
-## Danger Zone
+## Danger zone
 
 You can try `auto-run mode` aka yolo mode
 
 ## Alternatives
 
-- **Windsurf**: A lightweight AI-powered code editor focused on simplicity and speed
-- **VSCode + Github Copilot / Amazon Q**:
-  - VSCode with GitHub Copilot: Microsoft's AI pair programmer
-  - VSCode with Amazon Q: AWS's AI coding assistant
-  - Both provide similar AI capabilities but require separate subscriptions
+- **VS Code + GitHub Copilot**
+  - VS Code with GitHub Copilot: Microsoft’s AI pair programmer
 
 ## Reference
 

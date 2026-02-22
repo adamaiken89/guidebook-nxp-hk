@@ -1,13 +1,13 @@
-# Smoke Tests <!-- omit in toc -->
+# Smoke tests <!-- omit in toc -->
 
 - [What is it?](#what-is-it)
 - [Playwright](#playwright)
-- [Test Workflow](#test-workflow)
+- [Test workflow](#test-workflow)
 - [How do we execute the smoke tests?](#how-do-we-execute-the-smoke-tests)
-- [Playwright - what it offers](#playwright---what-it-offers)
+- [Playwright – what it offers](#playwright--what-it-offers)
   - [Tips to write test cases](#tips-to-write-test-cases)
-  - [Be avoid to run same action to run for each test](#be-avoid-to-run-same-action-to-run-for-each-test)
-    - [Use Case: Authentication](#use-case-authentication)
+  - [Avoid running the same action for each test](#avoid-running-the-same-action-for-each-test)
+    - [Use case: Authentication](#use-case-authentication)
   - [How to publish test reports](#how-to-publish-test-reports)
 - [How other people do the smoke tests](#how-other-people-do-the-smoke-tests)
 - [Reference](#reference)
@@ -16,11 +16,11 @@
 
 A QUICK, SIMPLE and most critical test cases to verify the system is working properly
 
-## [Playwright](https://playwright.dev "https://playwright.dev")
+## [Playwright](https://playwright.dev)
 
 A test framework that can simulate how we interact with browsers automatically
 
-## Test Workflow
+## Test workflow
 
 ```mermaid
 flowchart TB
@@ -51,16 +51,16 @@ flowchart TB
 - Go to all the pages user will see and see if we can load the content without errors
 - Go through the typical flows and see if the functions are working properly
 
-## Playwright - what it offers
+## Playwright – what it offers
 
-- provide nodejs runtime
-- be fast to start
-- can run in parallel
-- auto-wait until components are ready
-- support test execution recording & screen capture
-- support test recording
-- upload test reports to github pages with available [CI scripts](https://www.youtube.com/watch?v=F_nUVHBhrow&pp=ygUYI3Rlc3RyZXBvcnRzaW5wbGF5d3JpZ2h0)
-  - With an enterprise plan on github, the github pages can [set the visibility](https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/changing-the-visibility-of-your-github-pages-site) as `private`
+- Provide Node.js runtime
+- Be fast to start
+- Can run in parallel
+- Auto-wait until components are ready
+- Support test execution recording and screen capture
+- Support test recording
+- Upload test reports to GitHub Pages with available [CI scripts](https://www.youtube.com/watch?v=F_nUVHBhrow&pp=ygUYI3Rlc3RyZXBvcnRzaW5wbGF5d3JpZ2h0)
+  - With an enterprise plan on GitHub, GitHub Pages can [set the visibility](https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/changing-the-visibility-of-your-github-pages-site) as `private`
 
 ### Tips to write test cases
 
@@ -71,7 +71,7 @@ flowchart TB
   page.getByRole("heading", { name: "Company", exact: true }); // Heading with EXACT text `Company`
   ```
 
-  - To see the details of locator, check [Class Locator](https://playwright.dev/docs/api/class-locator "https://playwright.dev/docs/api/class-locator")
+  - To see the details of locator, see [Class Locator](https://playwright.dev/docs/api/class-locator)
 
 - Determine when to use `async matchers` and `generic matchers`
 
@@ -92,7 +92,7 @@ flowchart TB
   npx playwright test --grep "(?=.*@fast)(?=.*@slow)"
   ```
 
-- [Aria Snapshots](https://playwright.dev/docs/aria-snapshots) can provide a structural look on DOM level.
+- [Aria Snapshots](https://playwright.dev/docs/aria-snapshots) can provide a structural look at DOM level
 
   ```typescript
   await expect(page.locator('.nxp-app-header')).toMatchAriaSnapshot(
@@ -137,13 +137,13 @@ flowchart TB
   });
   ```
 
-- Please check [Playwright Best Practices](https://playwright.dev/docs/best-practices "https://playwright.dev/docs/best-practices") for more information
+- For more information, see [Playwright best practices](https://playwright.dev/docs/best-practices)
 
-### Be avoid to run same action to run for each test
+### Avoid running the same action for each test
 
-Sometimes we only want to run some actions once through the test execution. e.g. Authentication
+Sometimes we only want to run some actions once through the test execution (e.g. authentication)
 
-#### Use Case: Authentication
+#### Use case: Authentication
 
 1. Update auth as a new `project` in `playwright.config.ts`
 
@@ -194,22 +194,22 @@ Sometimes we only want to run some actions once through the test execution. e.g.
    echo $'\nplaywright/.auth' >> .gitignore
    ```
 
-Extract from: [https://playwright.dev/docs/auth](https://playwright.dev/docs/auth "https://playwright.dev/docs/auth")
+Extract from [Playwright auth](https://playwright.dev/docs/auth)
 
 ### How to publish test reports
 
-We prefer [publishing from a branch](https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site "https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site") because it can combine the reports easier
+We prefer [publishing from a branch](https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) because it can combine the reports more easily
 
-- Only enterprise version could set github pages visibility privately
+- Only the enterprise version can set GitHub Pages visibility to private
 
-- Please refer to our [workflow](./smoke-tests-playwright.yml) file
+- See our [workflow](./smoke-tests-playwright.yml) file
 
 ## How other people do the smoke tests
 
-- [VS Code](https://github.com/microsoft/vscode/wiki/Smoke-Test "https://github.com/microsoft/vscode/wiki/Smoke-Test")
+- [VS Code](https://github.com/microsoft/vscode/wiki/Smoke-Test)
 
 ## Reference
 
-- [MS Playwright Tutorial](https://learn.microsoft.com/en-us/training/modules/build-with-playwright "https://learn.microsoft.com/en-us/training/modules/build-with-playwright")
-- [Playwright Youtube Channel](https://www.youtube.com/@Playwrightdev "https://www.youtube.com/@Playwrightdev")
-- [Smoke Tests](<"https://en.wikipedia.org/wiki/Smoke_testing_(software)">)
+- [MS Playwright tutorial](https://learn.microsoft.com/en-us/training/modules/build-with-playwright)
+- [Playwright YouTube channel](https://www.youtube.com/@Playwrightdev)
+- [Smoke testing (software)](https://en.wikipedia.org/wiki/Smoke_testing_(software))

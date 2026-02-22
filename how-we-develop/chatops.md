@@ -1,13 +1,13 @@
 # ChatOps <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Objectives](#objectives)
 - [Implementation](#implementation)
 - [Tools](#tools)
   - [GitHub](#github)
   - [RSS](#rss)
-  - [Jira Cloud](#jira-cloud)
+  - [Jira cloud](#jira-cloud)
   - [DataDog](#datadog)
   - [Figma](#figma)
 - [Reference](#reference)
@@ -20,7 +20,7 @@ Table of Contents
 
 ## Implementation
 
-Stream most notifications to [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software")
+Stream most notifications to [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software)
 
 ## Tools
 
@@ -48,7 +48,7 @@ Stream most notifications to [Microsoft Teams](https://www.microsoft.com/en-us/m
 - `Tagged` Notifications triggered when someone tags you in GitHub
 - Notifications of any kinds of changes / deployment has made to those repositories
 
-> To set up a new channel from scratch, please check it [ChatOps for Microsoft Teams](https://github.com/integrations/microsoft-teams "https://github.com/integrations/microsoft-teams")
+> To set up a new channel from scratch, see [ChatOps for Microsoft Teams](https://github.com/integrations/microsoft-teams)
 
 ---
 
@@ -68,23 +68,23 @@ Stream most notifications to [Microsoft Teams](https://www.microsoft.com/en-us/m
 
 - Service Availability updates of different platforms
 
-> Check [Server Status](serverrss.md)
+> See [Server Status](serverrss.md)
 
 ---
 
-### Jira Cloud
+### Jira cloud
 
 #### Apps <!-- omit in toc -->
 
 - Jira Cloud
 
-#### Jira - Setup <!-- omit in toc -->
+#### Jira – Setup <!-- omit in toc -->
 
 - Search `Jira Cloud`
 - Sign in your Atlassian account
 - Pin Jira Cloud in MS Teams
 
-#### Jira - Benefits <!-- omit in toc -->
+#### Jira – Benefits <!-- omit in toc -->
 
 - Notifications from all the tickets in Jira you have tagged and involved
 
@@ -92,18 +92,18 @@ Stream most notifications to [Microsoft Teams](https://www.microsoft.com/en-us/m
 
 ### DataDog
 
-#### DataDog - Channels <!-- omit in toc -->
+#### DataDog – Channels <!-- omit in toc -->
 
-- channels in the team `DataDog Monitor`
-  > Please ask your engineering lead for the access to those channels / Teams
+- Channels in the team: `DataDog Monitor`
+  > Ask your engineering lead for access to those channels or teams
 
-- Check [Integration with Microsoft Teams](https://docs.datadoghq.com/integrations/microsoft_teams "https://docs.datadoghq.com/integrations/microsoft_teams") for the integration guide
+- For the integration guide, see [Integration with Microsoft Teams](https://docs.datadoghq.com/integrations/microsoft_teams)
 
-#### DataDog - Setup <!-- omit in toc -->
+#### DataDog – Setup <!-- omit in toc -->
 
 - N/A
 
-#### DataDog - Benefits <!-- omit in toc -->
+#### DataDog – Benefits <!-- omit in toc -->
 
 - Notifications from the running backend APIs in case there are any errors
 
@@ -114,22 +114,22 @@ Stream most notifications to [Microsoft Teams](https://www.microsoft.com/en-us/m
 - Find and select the Figma app
 - From the app's chat box, type Connect and send the message
 - Follow the prompts to connect your Figma account
-- Once connected, type `On` into the chat box and send the message to enable notifications.
+- Once connected, type `On` into the chat box and send the message to enable notifications
 
-#### Figma - Setup <!-- omit in toc -->
+#### Figma – Setup <!-- omit in toc -->
 
-Check [ChatOps for Figma](https://help.figma.com/hc/en-us/articles/7405452518423-Figma-and-Microsoft-Teams "https://help.figma.com/hc/en-us/articles/7405452518423-Figma-and-Microsoft-Teams")
+See [ChatOps for Figma](https://help.figma.com/hc/en-us/articles/7405452518423-Figma-and-Microsoft-Teams)
 
-#### Figma - Benefits <!-- omit in toc -->
+#### Figma – Benefits <!-- omit in toc -->
 
 - Notifications from all the comments in Figma you have tagged and involved
 
 - Illustrations
 
-![figma set up](https://github.com/adamwan-nexplore/guidebook-nxp-hk/assets/124669872/8ba28515-17a7-403f-a8db-37e4a8333ea0)
+![figma set up](<chatops - setup.png>)
 
-![figma ChatOps](https://github.com/adamwan-nexplore/guidebook-nxp-hk/assets/124669872/f0a5dc82-a73a-4208-ae59-c0a454f66058)
+![figma ChatOps](<chatops - demo.png>)
 
 ## Reference
 
-- [What are the Benefits of ChatOps](https://www.ibm.com/cloud/blog/benefits-of-chatops "https://www.ibm.com/cloud/blog/benefits-of-chatops")
+- [What are the benefits of ChatOps](https://www.ibm.com/cloud/blog/benefits-of-chatops)

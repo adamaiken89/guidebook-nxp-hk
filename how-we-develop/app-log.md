@@ -1,45 +1,45 @@
-# Application Logging <!-- omit in toc -->
+# Application logging <!-- omit in toc -->
 
 ## Structural logging
 
 Each log entry should be traceable
 
-1. when
-2. whom
-3. what key parameters
-4. what correlation_id to find those related entries
+1. When
+2. Whom
+3. What key parameters
+4. What `correlation_id` to find related entries
 
 ## Searchable
 
 Each log entry should be searchable
 
-- Besides the attribute `msg`, please provide some key attributes for searching / filtering.
+- Besides the `msg` attribute, provide key attributes for searching and filtering
 
-## Log Level
+## Log level
 
-Each log entry should set the log level properly
+Set the log level properly for each entry
 
-- Help any further analysis and in case there are something abnormal
+- This helps analysis and spotting abnormal behaviour
 
-> It is fine to log something randomly for investigation but please make sure the log level is in `debug` / `verbose`
+> You can log ad hoc for investigation, but use `debug` or `verbose` level
 
-## Legal Compliance
+## Legal compliance
 
-All log entries in the cluster will sit into DataDog (Europe) due to [GDPR](https://www.wired.co.uk/article/what-is-gdpr-uk-eu-legislation-compliance-summary-fines-2018 "https://www.wired.co.uk/article/what-is-gdpr-uk-eu-legislation-compliance-summary-fines-2018")
+All log entries in the cluster are sent to DataDog (Europe) for [GDPR](https://www.wired.co.uk/article/what-is-gdpr-uk-eu-legislation-compliance-summary-fines-2018) compliance
 
-## Log Reference
+## Log reference
 
-Each log entry
+Each log entry should:
 
-- should have `at least one key attributes` to match the data
-- should NOT have too many attributes (i.e. keep it `less than 10`)
+- Have at least one key attribute to match the data
+- Not have too many attributes (keep it under 10)
 
-> Sensitive Information like `password` and `JWT token` should be redacted
+> Redact sensitive information such as passwords and JWT tokens
 
 ## Implementation
 
-- [Pino](https://github.com/pinojs/pino "https://github.com/pinojs/pino"). It is one of the most popular log libraries supporting `NestJS`
+- [Pino](https://github.com/pinojs/pino) – A popular logging library for NestJS
 
 ## Reference
 
-- [What Is Structured Logging?](https://sematext.com/glossary/structured-logging "https://sematext.com/glossary/structured-logging")
+- [What is structured logging?](https://sematext.com/glossary/structured-logging)

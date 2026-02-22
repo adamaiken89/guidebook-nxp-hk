@@ -1,22 +1,22 @@
 # Scrum <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
-- [4 Keys elements](#4-keys-elements)
+- [4 key elements](#4-key-elements)
   - [Values](#values)
   - [Roles](#roles)
   - [Artifacts](#artifacts)
-  - [5 (+1) Events](#5-1-events)
-- [Differences between Scrum and Hybrid Waterfall](#differences-between-scrum-and-hybrid-waterfall)
-  - [Scrum VS Hybrid Waterfall](#scrum-vs-hybrid-waterfall)
+  - [5 (+1) events](#5-1-events)
+- [Differences between Scrum and hybrid waterfall](#differences-between-scrum-and-hybrid-waterfall)
+  - [Scrum vs hybrid waterfall](#scrum-vs-hybrid-waterfall)
 - [Definition of Done (DoD)](#definition-of-done-dod)
-- [KanBan in JIRA](#kanban-in-jira)
-  - [Development Workflow](#development-workflow)
-  - [Special Stages](#special-stages)
-  - [Board 1 - Development Board](#board-1---development-board)
-  - [Board 2 - Product Board](#board-2---product-board)
+- [Kanban in JIRA](#kanban-in-jira)
+  - [Development workflow](#development-workflow)
+  - [Special stages](#special-stages)
+  - [Board 1 – Development board](#board-1--development-board)
+  - [Board 2 – Product board](#board-2--product-board)
 
-## 4 Keys elements
+## 4 key elements
 
 ### Values
 
@@ -38,7 +38,7 @@ Table of Contents
 - Sprint Backlog
 - Increment
 
-### 5 (+1) Events
+### 5 (+1) events
 
 - Sprint - Programming
 - Sprint Planning - Meeting
@@ -47,31 +47,33 @@ Table of Contents
 - Sprint Retrospectives - Meeting
 - (Refinement)
 
-## Differences between Scrum and Hybrid Waterfall
+## Differences between Scrum and hybrid waterfall
 
-### Scrum VS Hybrid Waterfall
+### Scrum vs hybrid waterfall
 
-- Fixed Time-boxing VS Fixed Scope
-- Controllable Scope OR Resources VS Controllable Resources OR Time
-- Give up non-core features VS Delay deliveries
-- [What is time-boxing](https://www.scruminc.com/what-is-timeboxing "https://www.scruminc.com/what-is-timeboxing")
+- Fixed time-boxing vs fixed scope
+- Controllable scope or resources vs controllable resources or time
+- Give up non-core features vs delay deliveries
+- For more information, see [What is time-boxing](https://www.scruminc.com/what-is-timeboxing)
 
-## [Definition of Done (DoD)](https://www.productplan.com/learn/agile-definition-of-done/#:~:text=Defining%20the%20definition%20of%20done,progress%E2%80%9D%20to%20%E2%80%9Cdone.%E2%80%9D "https://www.productplan.com/learn/agile-definition-of-done/#:~:text=Defining%20the%20definition%20of%20done,progress%E2%80%9D%20to%20%E2%80%9Cdone.%E2%80%9D")
+## Definition of Done (DoD)
+
+For more information, see [Definition of Done](https://www.productplan.com/learn/agile-definition-of-done/)
 
 - Code is peer-reviewed
 - Code is checked in
 - Code is deployed to test environment
-- Code/feature passes regression testing
-- Code/feature passes smoke testing
+- Code or feature passes regression testing
+- Code or feature passes smoke testing
 - Code is documented
 - Help documentation is updated
-- Feature is OK'd by stakeholders
+- Feature is approved by stakeholders
 
-In NEXPLORE, DoD is `NOT universal`. Each project needs to define its own DoD before it starts
+At NEXPLORE, DoD is not universal. Each project defines its own DoD before starting
 
-## KanBan in JIRA
+## Kanban in JIRA
 
-### Development Workflow
+### Development workflow
 
 - To Do
 - In Progress
@@ -90,7 +92,7 @@ In NEXPLORE, DoD is `NOT universal`. Each project needs to define its own DoD be
 - Done
   - DoD has fulfilled
 
-### Special Stages
+### Special stages
 
 - Draft
   - Placeholders for incomplete ticket details
@@ -99,17 +101,17 @@ In NEXPLORE, DoD is `NOT universal`. Each project needs to define its own DoD be
 - Blocked
   - Blocked from progressing
 
-### Board 1 - Development Board
+### Board 1 – Development board
 
 - It is a Scrum board
 - Designed for development
 - Visualize every movement of tasks across system
 
-  ![Development Board](https://github.com/adamwan-nexplore/guidebook-nxp-hk/assets/124669872/2f12dc3a-07d3-4fdd-9a55-1b33694a6b5c)
+![Sprint Board](<scrum - sprint board.png>)
 
-### Board 2 - Product Board
+### Board 2 – Product board
 
 - It is a KanBan board
 - Designed for product end-to-end journey from ideas to completion
 
-  ![Product Board](https://github.com/adamwan-nexplore/guidebook-nxp-hk/assets/124669872/26caa680-e86c-4d10-981c-c958736b4571)
+![Kanban Board](<scrum - kanban board.png>)

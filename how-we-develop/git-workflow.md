@@ -1,11 +1,11 @@
-# Git Workflow <!-- omit in toc -->
+# Git workflow <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Introduction](#introduction)
-- [Application Development](#application-development)
+- [Application development](#application-development)
 - [Hotfix](#hotfix)
-- [Infrastructure Change](#infrastructure-change)
+- [Infrastructure change](#infrastructure-change)
 
 ## Introduction
 
@@ -18,7 +18,7 @@ We use [GitLab Flow](https://about.gitlab.com/topics/version-control/what-is-git
 
 *We might switch to `trunk-based development` IF there are more environments. Check how [Atlassian](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development "Trunk-based development - Learn why this version control management practice is common practice among DevOps teams."), [Trunk-based Development Official Site](https://trunkbaseddevelopment.com "Trunk Based Development: Introduction") and [Google](https://cloud.google.com/architecture/devops/devops-tech-trunk-based-development "Prevent merge-conflict hassles with trunk-based development practices") think of it*
 
-## Application Development
+## Application development
 
 ```mermaid
 ---
@@ -89,7 +89,7 @@ flowchart TD
     develop -..->|deploy| dev-env
 ```
 
-## Infrastructure Change
+## Infrastructure change
 
 ```mermaid
 ---
@@ -131,4 +131,4 @@ flowchart TD
     prod -..->|deploy| prod-env
 ```
 
-- We believe in [infrastructure as product](https://www.thoughtworks.com/insights/articles/infrastructure-as-product). `sandbox` branch will be the development environment for DevOps. All other branches are treated as `production` environments.
+- We believe in [infrastructure as product](https://www.thoughtworks.com/insights/articles/infrastructure-as-product). The `sandbox` branch is the development environment for DevOps. All other branches are treated as production environments.

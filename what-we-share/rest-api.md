@@ -1,17 +1,17 @@
-# REST API Design <!-- omit in toc -->
+# REST API design <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Concepts](#concepts)
-  - [Six Constraints](#six-constraints)
-- [Interfaces of Rest API](#interfaces-of-rest-api)
+  - [Six constraints](#six-constraints)
+- [Interfaces of REST API](#interfaces-of-rest-api)
   - [Input](#input)
-    - [Non REST](#non-rest)
+    - [Non-REST](#non-rest)
     - [REST (1)](#rest-1)
     - [REST (2)](#rest-2)
-    - [HTTP Verbs](#http-verbs)
+    - [HTTP verbs](#http-verbs)
   - [Output](#output)
-    - [Status Code](#status-code)
+    - [Status code](#status-code)
     - [Examples](#examples)
 - [Discussion (1)](#discussion-1)
   - [All actions with side effect target one resource at one call. WHY???](#all-actions-with-side-effect-target-one-resource-at-one-call-why)
@@ -28,17 +28,17 @@ Table of Contents
   - [If working for multiple resources](#if-working-for-multiple-resources)
   - [Hard to describe some endpoints accurately through REST](#hard-to-describe-some-endpoints-accurately-through-rest)
   - [Very hard to describe non-data status change](#very-hard-to-describe-non-data-status-change)
-  - [Filter collection data can be very very hard](#filter-collection-data-can-be-very-very-hard)
+  - [Filtering collection data can be very hard](#filtering-collection-data-can-be-very-hard)
 - [Reference](#reference)
 - [Further Reading](#further-reading)
 
 ## Concepts
 
-- [REST](https://en.wikipedia.org/wiki/Representational_state_transfer "https://en.wikipedia.org/wiki/Representational_state_transfer") = REpresentational State Transfer
+- [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) = Representational State Transfer
 
 - Safe API
 
-### Six Constraints
+### Six constraints
 
 - Uniform interface
 - Client-server
@@ -47,13 +47,13 @@ Table of Contents
 - Layered system
 - Code on demand (optional)
 
-## Interfaces of Rest API
+## Interfaces of REST API
 
 ### Input
 
 - Resource must be noun, no verbs in URI
 
-#### Non REST
+#### Non-REST
 
 - `GET https://api.control.nexplore.com/core/ + getEntity/:id`
 - HTTP Verb: (no use)
@@ -71,9 +71,9 @@ Table of Contents
 - HTTP Verb: action
 - URI: (directory) + resource (collection)
 
-#### HTTP Verbs
+#### HTTP verbs
 
-- ONLY use the followings
+- Only use the following
 
 - Create: Post
 - Retrieve: Get
@@ -83,7 +83,7 @@ Table of Contents
 
 ### Output
 
-#### Status Code
+#### Status code
 
 - Create: 201
 - Retrieve: 200
@@ -112,75 +112,69 @@ Table of Contents
 - mGET?
 - mPUT?
 
-### If supporting multiple resources in a single call, think about -
+### If supporting multiple resources in a single call, think about
 
-- How to manage transaction when more than one resources?
-- How to manage failures? rollback / atomic / best effort
+- How to manage transactions when more than one resource is involved?
+- How to manage failures? (rollback / atomic / best effort)
 
-## Standard & Framework
+## Standard and framework
 
-### [Richardson Maturity Model](https://martinfowler.com/articles/richardsonMaturityModel.html "https://martinfowler.com/articles/richardsonMaturityModel.html")
+### [Richardson Maturity Model](https://martinfowler.com/articles/richardsonMaturityModel.html)
 
-- Level 0 - None
-- Level 1 - Resources
-- Level 2 - HTTP Verbs
-- Level 3 - Hypermedia Controls
+- Level 0 – None
+- Level 1 – Resources
+- Level 2 – HTTP verbs
+- Level 3 – Hypermedia controls
 
-### [JSON::API](https://jsonapi.org "https://jsonapi.org")
+### [JSON:API](https://jsonapi.org)
 
-- A complete specification on how to implement REST API Level 3
+- A complete specification for implementing REST API at Level 3
 
 ## Discussion (2)
 
-### Singular resource vs Plural resource(s)?
+### Singular resource vs plural resource(s)?
 
 - De facto standard: plural (but opinionated)
 
 ### How to configure different shape of the output?
 
-- use of query as the additional parameters
+- Use query parameters for additional options
 
 ### How to add some additional checking?
 
-- put those information to header?
+- Put that information in headers?
 
 ## Issues on REST
 
 ### If working for multiple resources
 
-- how to make it transactional?
+- How to make it transactional?
 
 ### Hard to describe some endpoints accurately through REST
 
-- too little operations allowed (verbs)
+- Too few operations (verbs) allowed
 
-e.g.
-
-- upload
-- send
-- deliver
+  e.g. upload, send, deliver
 
 ### Very hard to describe non-data status change
 
 - lock / unlock / approved?
 
-### Filter collection data can be very very hard
+### Filtering collection data can be very hard
 
-- Query parameter is hard to specify data with types (string based)
+- Query parameters are string-based and hard to type
 
-e.g.
+  e.g. null vs 'null' vs undefined vs '' (empty string)
 
-- null vs 'null' vs undefined vs '' (empty string)
-
--> Graphql
+  → Consider GraphQL
 
 ## Reference
 
-- [API Design Patterns](https://www.manning.com/books/api-design-patterns "https://www.manning.com/books/api-design-patterns")
-- [Web API的设计与开发(Chinese)](https://book.douban.com/subject/27054104 "https://book.douban.com/subject/27054104") or [Web API: The Good Parts (Japanese)](https://www.amazon.co.jp/Web-API-Parts-%E6%B0%B4%E9%87%8E-%E8%B2%B4%E6%98%8E/dp/4873116864 "https://www.amazon.co.jp/Web-API-Parts-%E6%B0%B4%E9%87%8E-%E8%B2%B4%E6%98%8E/dp/4873116864")
-- [REST API Tutorial](https://restfulapi.net "https://restfulapi.net")
-- [Dissertation - Architectural Styles and the Design of Network-based Software Architectures](https://ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf "https://ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf")
+- [API Design Patterns](https://www.manning.com/books/api-design-patterns)
+- [Web API的设计与开发 (Chinese)](https://book.douban.com/subject/27054104) or [Web API: The Good Parts (Japanese)](https://www.amazon.co.jp/Web-API-Parts-%E6%B0%B4%E9%87%8E-%E8%B2%B4%E6%98%8E/dp/4873116864)
+- [REST API Tutorial](https://restfulapi.net)
+- [Dissertation – Architectural Styles and the Design of Network-based Software Architectures](https://ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf)
 
-## Further Reading
+## Further reading
 
-- [Architectural Styles and the Design of Network-based Software Architectures - Roy Fielding](https://ics.uci.edu/~fielding/pubs/dissertation/top.htm "https://ics.uci.edu/~fielding/pubs/dissertation/top.htm")
+- [Architectural Styles and the Design of Network-based Software Architectures – Roy Fielding](https://ics.uci.edu/~fielding/pubs/dissertation/top.htm)

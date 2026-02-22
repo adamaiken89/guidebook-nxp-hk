@@ -1,6 +1,6 @@
-# UI UX Designer Challenge
+# UI/UX designer challenge
 
-## User Story
+## User story
 
 As a construction inspector, I need a photo management application to help my daily tasks
 
@@ -9,36 +9,35 @@ As a construction inspector, I need a photo management application to help my da
 
 ## Requirement
 
-### User Requirements
+### User requirements
 
-- Through this application, the user should be able to do the following tasks
-  - login
-  - view and choose albums
-  - view photos inside the albums
-  - search albums and photos
-  - take photos and put inside the album directly
-  - mark up photos
-  - allow user to add / update information
-  - upload / download photos
-  - share albums / photos
-- You should make your own decision what functions to be in mobile app and in web application
+- Through this application, the user should be able to:
+  - Log in
+  - View and choose albums
+  - View photos inside albums
+  - Search albums and photos
+  - Take photos and add them to an album directly
+  - Mark up photos
+  - Add or update information
+  - Upload and download photos
+  - Share albums and photos
+- You decide which functions are in the mobile app and which in the web application
 
-### Technical Requirements
+### Technical requirements
 
 - It must be development-ready (i.e. engineers should be able to develop the applications based on your mockups)
 - You are free to use any resources
 - Your mockups should be in `Figma`
 - You can consider providing some descriptions on each mockups
 
-## Assessment Criteria
+## Assessment criteria
 
-- User friendly :)
+- User-friendly
 - Easy-to-follow workflow
-- Amount of guidelines on some edge cases of the applications
-  - errors due to system defeats
-  - errors on user side
-  - empty data in some pages
-    (how the album looks like if there are no photos?)
+- Clear guidelines for edge cases:
+  - Errors due to system defects
+  - Errors on the user side
+  - Empty data (e.g. how the album looks when there are no photos)
 
 ## Submission
 

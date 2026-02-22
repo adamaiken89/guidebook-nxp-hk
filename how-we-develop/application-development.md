@@ -1,8 +1,8 @@
-# Application Development <!-- omit in toc -->
+# Application development <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
-- [Data Security](#data-security)
+- [Data security](#data-security)
 - [Interfaces](#interfaces)
   - [Request](#request)
   - [Response](#response)
@@ -10,30 +10,30 @@ Table of Contents
 - [Database](#database)
   - [Transaction](#transaction)
   - [TypeORM](#typeorm)
-- [Quality Assurance](#quality-assurance)
-- [Pull Request \& Code Review](#pull-request--code-review)
+- [Quality assurance](#quality-assurance)
+- [Pull request and code review](#pull-request-and-code-review)
 - [Refactoring](#refactoring)
 - [Reference](#reference)
 
-## Data Security
+## Data security
 
-- Always validate inputs (sanitization).
-  - wrong interfaces can crash the app and introduce un-expected bugs
-- All ids referencing need to check carefully
-  - Is ID the expected type? (integer vs uuid)
-  - Does ID actually exist?
-  - Does ID belong to the same module?
+- Always validate inputs (sanitization)
+  - Wrong interfaces can crash the app and introduce unexpected bugs
+- Check all ID references carefully
+  - Is the ID the expected type? (integer vs UUID)
+  - Does the ID actually exist?
+  - Does the ID belong to the same module?
 
 ## Interfaces
 
-Interfaces of API are very IMPORTANT.
+API interfaces are very important
 
 - Clean
-- Un-surprised
+- Unsurprising
   - Uniform interfaces
 - Focused
   - Group resources
-  - Be avoid to send random fields without scoping
+  - Avoid sending random fields without scoping
 
 ### Request
 
@@ -41,58 +41,53 @@ Interfaces of API are very IMPORTANT.
 
 2. Standardize the way to use `header`, `param`, `query`, and `body`
 
-  for example:
+  For example:
 
   ```bash
-    POST https://qualitycontrol.nexplore.com/projects/{projectId}?notifyUsers=true
+  POST https://qualitycontrol.nexplore.com/projects/PROJECT-ID?notifyUsers=true
 
-    Authorization: Bearer {TOKEN}
+  Authorization: Bearer TOKEN
 
-    {
-        "name": "project name",
-        "code": "code",
-        "participants": [
-          "adam",
-          "benny",
-          "carlos",
-          ...
-        ]
-        ...
-    }
-
+  {
+    "name": "project name",
+    "code": "code",
+    "participants": ["adam", "benny", "carlos", ...]
+  }
   ```
 
-- header = general settings on that domain, `Authorization`
-- param = identifier of resource, `projectId`
-- query = non-core features - `notifyUsers`
-- body = persistent data
+  Replace PROJECT-ID and TOKEN with your own values
+
+- `header` = General settings on that domain (e.g. `Authorization`)
+- `param` = Identifier of resource (e.g. `projectId`)
+- `query` = Non-core features (e.g. `notifyUsers`)
+- `body` = Persistent data
 
 ### Response
 
-1. Categorize User ERROR correctly (4xx status code). It reduces user frictions
+1. Categorize user errors correctly (4xx status code). It reduces user friction.
 
-- data input
-- unauthorized action
-- unauthenticated
+- Data input errors
+- Unauthorized action
+- Unauthenticated
 
-1. Categorize System ERROR correctly (5xx status code). It could be helpful on setting alerts
+1. Categorize system errors correctly (5xx status code). It helps with setting alerts
 
-- database queries
-- connection errors
-- business logic
+- Database queries
+- Connection errors
+- Business logic
 
 ### Style
 
 REST is NOT necessary
 
 - However, we should apply some of constraints to make our API style consistent
-- If you do not know what is REST - check [REST API](../what-we-share/rest-api.md)
+- For more information, see [REST API](../what-we-share/rest-api.md)
 
 - If using REST, PUT is often simpler to implement than PATCH
 
 ## Database
 
-- Review your database table structure, indexing, and queries carefully - check [Database Design](database-design.md)
+- Review your database table structure, indexing, and queries carefully. For more information, see [Database Design](database-design.md)
 
 ### Transaction
 
@@ -100,17 +95,17 @@ Make sure change from multiple SQL queries applied atomically and rollback the c
 
 - Should ONLY be used when modifying data
 
-- Be AVOID to fetch data inside a transaction
-- Be AVOID to make external actions inside a transaction, such as:
+- Avoid fetching data inside a transaction
+- Avoid making external actions inside a transaction, such as:
   - Sending emails
   - Sending messages to a service bus
   - Making remote API calls
 
 ### TypeORM
 
-- Be AVOID to use `orWhere` unless absolutely necessary (it often requires brackets).
-- Minimize the use of brackets in queries.
-- Use `andWhere` or `orWhere` only if the conditions are optional.
+- Avoid using `orWhere` unless absolutely necessary (it often requires brackets)
+- Minimize the use of brackets in queries
+- Use `andWhere` or `orWhere` only if the conditions are optional
 
   ```typescript
   const photosRepo = getRepository(Photo);
@@ -128,26 +123,26 @@ Make sure change from multiple SQL queries applied atomically and rollback the c
 
 - `Promise.all` [does not work well](https://github.com/medusajs/medusa/issues/5529) with `transaction`
 
-## Quality Assurance
+## Quality assurance
 
-- **Unit tests** are helpful - check [Developer Testing](dev-testing.md)
+- **Unit tests** are helpful. For more information, see [Developer Testing](dev-testing.md)
 - **Integration tests** can expose a lot of issues
 - **Smoke tests** can ensure the system is working in a timely manner
 
-## Pull Request & Code Review
+## Pull request and code review
 
 - Discover something you do not know
 - Audit the change of code
 
 ## Refactoring
 
-Be aware of the code smell
+Be aware of code smell
 
-- Be more manageable and easier to write and understand
-- There are tools available, e.g. [SonarQube for IDE](../what-we-use/sonarqube.md)
+- Make code more manageable and easier to write and understand
+- Tools are available; for more information, see [SonarQube for IDE](../what-we-use/sonarqube.md)
 
 ## Reference
 
-- [Refactoring Guru](https://refactoring.guru "https://refactoring.guru")
-- [Refactoring](https://martinfowler.com/books/refactoring.html "https://martinfowler.com/books/refactoring.html")
-- [Tidy First?](https://www.oreilly.com/library/view/tidy-first/9781098151232 "https://www.oreilly.com/library/view/tidy-first/9781098151232")
+- [Refactoring Guru](https://refactoring.guru)
+- [Refactoring](https://martinfowler.com/books/refactoring.html)
+- [Tidy First?](https://www.oreilly.com/library/view/tidy-first/9781098151232)

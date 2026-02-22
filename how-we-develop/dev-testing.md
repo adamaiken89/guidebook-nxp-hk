@@ -1,11 +1,11 @@
-# Developer Testing (1) - Introduction and Patterns <!-- omit in toc -->
+# Developer testing (1) – Introduction and patterns <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Some important terms](#some-important-terms)
-- [The Goal](#the-goal)
-- [~~The Goal~~ The Ultimate Goals](#the-goal-the-ultimate-goals)
-- [Tips to write Unit Tests in Jest](#tips-to-write-unit-tests-in-jest)
+- [The goal](#the-goal)
+- [~~The goal~~ The ultimate goals](#the-goal-the-ultimate-goals)
+- [Tips to write unit tests in Jest](#tips-to-write-unit-tests-in-jest)
 - [Reference](#reference)
 
 Before it starts, can you tell
@@ -27,9 +27,9 @@ Before it starts, can you tell
 
 **Exit Point(s)** - The effect / output after the input was applied to the SUT
 
-## The Goal
+## The goal
 
-`Write more pure functions`. It will help making our codes to be more testable.
+`Write more pure functions`. It helps make our code more testable.
 
 - Pure functions:
   - Returns value / error (easiest, check the output directly)
@@ -38,21 +38,21 @@ Before it starts, can you tell
   - Change the internal states (hard, listen to the state change)
   - Invoke external dependencies (very hard, might need to inject some codes to test)
 
-## ~~The Goal~~ The Ultimate Goals
+## ~~The goal~~ The ultimate goals
 
 1. Reduce the number of impure functions
 2. Group those impure functions together, or at least in a managed way
 3. Do not dream of eliminate those entirely
 4. We need to store the data in our disk by the use of impure functions
 
-## Tips to write Unit Tests in Jest
+## Tips to write unit tests in Jest
 
-1. Should test one exit point per test case
+1. Test one exit point per test case
 
-2. Definition of Unit Test
+2. Definition of unit test
 
-   - fast
-   - no extra setup
+   - Fast
+   - No extra setup
 
 3. What we prefer to have test case files
 
@@ -60,7 +60,7 @@ Before it starts, can you tell
    - Plugin Recommended for VSCode: `Jest Runner`
    - Can run the spec files immediately when you save the `.spec.ts` files
 
-4. Learn what is [snapshot testing](https://jestjs.io/docs/snapshot-testing "https://jestjs.io/docs/snapshot-testing")
+4. Learn what is [snapshot testing](https://jestjs.io/docs/snapshot-testing)
 
    - Try `toMatchInlineSnapshot()` (similar one is `toMatchSnapshot()`)
 
@@ -200,7 +200,7 @@ Before it starts, can you tell
     });
     ```
 
-11. [Nock Recording](https://github.com/nock/nock#recording "https://github.com/nock/nock#recording") (Set up the real integration to call the APIs, and then capture the response for mock testing)
+11. [Nock recording](https://github.com/nock/nock#recording) (Set up the real integration to call the APIs, and then capture the response for mock testing)
 
 12. How to mock data (OOP vs Functional)
 
@@ -218,11 +218,11 @@ Before it starts, can you tell
 
 13. Pay extra attention to the terms like `mocks`, `stubs`, `fake` and `double`. There are several different definitions.
 
-14. Use `toEqual` rather than `toBe`. Similarly, use `toEqual` rather than `toMatchObject`. Check [Why you should never use toBe() in Jest](https://dev.to/thejaredwilcurt/why-you-should-never-use-tobe-in-jest-48ca "https://dev.to/thejaredwilcurt/why-you-should-never-use-tobe-in-jest-48ca").
+14. Use `toEqual` rather than `toBe`. Similarly, use `toEqual` rather than `toMatchObject`. See [Why you should never use toBe() in Jest](https://dev.to/thejaredwilcurt/why-you-should-never-use-tobe-in-jest-48ca).
 
 ## Reference
 
-- [The Art of Unit Testing](https://www.manning.com/books/the-art-of-unit-testing-third-edition "https://www.manning.com/books/the-art-of-unit-testing-third-edition")
-- [The Art of Unit Testing (GOTO 2021)](https://www.youtube.com/watch?v=6ndAWzc2F-I "https://www.youtube.com/watch?v=6ndAWzc2F-I")
-- [XUnit Patterns.com](http://xunitpatterns.com/Mocks,%20Fakes,%20Stubs%20and%20Dummies.html "http://xunitpatterns.com/Mocks,%20Fakes,%20Stubs%20and%20Dummies.html")
-- [Better Specs](https://www.betterspecs.org "https://www.betterspecs.org")
+- [The Art of Unit Testing](https://www.manning.com/books/the-art-of-unit-testing-third-edition)
+- [The Art of Unit Testing (GOTO 2021)](https://www.youtube.com/watch?v=6ndAWzc2F-I)
+- [XUnit Patterns.com](http://xunitpatterns.com/Mocks,%20Fakes,%20Stubs%20and%20Dummies.html)
+- [Better Specs](https://www.betterspecs.org)

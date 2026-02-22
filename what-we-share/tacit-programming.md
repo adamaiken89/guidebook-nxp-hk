@@ -1,15 +1,15 @@
-# Tacit Programming / Point Free Style <!-- omit in toc -->
+# Tacit programming / point-free style <!-- omit in toc -->
 
 ## Introduction
 
-- Functional Light Javascript
+- Functional Light JavaScript
 
-  > A popular style of coding in the FP world aims to reduce some of the visual clutter by removing unnecessary parameter-argument mapping
+  > A popular style in the FP world that reduces visual clutter by removing unnecessary parameter–argument mapping
 
-- Point = Argument
-- Point Free = No arguments to use a function (Only one argument but we consume through functional chain)
+- Point = argument
+- Point-free = using a function without explicit arguments (e.g. one argument consumed through a functional chain)
 
-## A Simple Example
+## A simple example
 
 ```typescript
 const sumOfValues = sum(
@@ -40,6 +40,6 @@ const incrementByThree = curriedIncrement(3);
 
 ## Reference
 
-- [Tacit Programming - Wiki](https://en.wikipedia.org/wiki/Tacit_programming "https://en.wikipedia.org/wiki/Tacit_programming")
-- [Tacit Programming - APL Wiki](https://aplwiki.com/wiki/Tacit_programming "https://aplwiki.com/wiki/Tacit_programming")
-- [What are advantages and disadvantages of "point free" style in functional programming?](https://stackoverflow.com/questions/5671271/what-are-advantages-and-disadvantages-of-point-free-style-in-functional-progra "https://stackoverflow.com/questions/5671271/what-are-advantages-and-disadvantages-of-point-free-style-in-functional-progra")
+- [Tacit programming – Wikipedia](https://en.wikipedia.org/wiki/Tacit_programming)
+- [Tacit programming – APL Wiki](https://aplwiki.com/wiki/Tacit_programming)
+- [What are advantages and disadvantages of point-free style in functional programming?](https://stackoverflow.com/questions/5671271/what-are-advantages-and-disadvantages-of-point-free-style-in-functional-progra)

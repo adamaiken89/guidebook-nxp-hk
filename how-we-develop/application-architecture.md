@@ -1,12 +1,12 @@
-# Application Architecture <!-- omit in toc -->
+# Application architecture <!-- omit in toc -->
 
-Table of Contents
+Table of contents
 
 - [Overview](#overview)
 - [Purpose](#purpose)
 - [Constraints](#constraints)
 - [Recommendations](#recommendations)
-- [Types of Component](#types-of-component)
+- [Types of component](#types-of-component)
   - [Core](#core)
   - [Core (II)](#core-ii)
   - [Complimentary (I)](#complimentary-i)
@@ -16,7 +16,7 @@ Table of Contents
   - [Service](#service)
   - [Helper](#helper)
   - [Component](#component)
-- [Design Principles](#design-principles)
+- [Design principles](#design-principles)
 - [Checklist](#checklist)
 - [Reference](#reference)
 
@@ -88,14 +88,14 @@ flowchart
 
 ## Constraints
 
-- Do not cross import the same level of logic components
-- Be avoid to cross import constants, enums, types and interfaces
+- Do not cross-import the same level of logic components
+- Avoid cross-importing constants, enums, types, and interfaces
 
 ## Recommendations
 
 - Always write unit tests for helper files
 
-## Types of Component
+## Types of component
 
 ### Core
 
@@ -161,14 +161,14 @@ flowchart
 - Is an extension to certain services
 - Simplify the business logic in services
 
-## Design Principles
+## Design principles
 
 - Orthogonality
-- Functional Paradigms
+- Functional paradigms
 - Clean Architecture / Hexagonal Architecture
 - (Not) Domain Driven Design at development
-  - can be verified only after launched
-  - refactor if necessary
+  - Can be verified only after launch
+  - Refactor if necessary
 
 ## Checklist
 
@@ -180,7 +180,7 @@ flowchart
 
 ## Reference
 
-- [Orthogonality in Software Engineering](https://www.freecodecamp.org/news/orthogonality-in-software-engineering "https://www.freecodecamp.org/news/orthogonality-in-software-engineering")
-- [The Pragmatic Programmer, 20th Anniversary Edition](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition")
-- [The Clean Code Blog](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html "https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html")
-- [Get Your Hands Dirty on Clean Architecture (2nd edition)](https://thombergs.gumroad.com/l/gyhdoca "https://thombergs.gumroad.com/l/gyhdoca")
+- [Orthogonality in Software Engineering](https://www.freecodecamp.org/news/orthogonality-in-software-engineering)
+- [The Pragmatic Programmer, 20th Anniversary Edition](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition)
+- [The Clean Code Blog](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+- [Get Your Hands Dirty on Clean Architecture (2nd edition)](https://thombergs.gumroad.com/l/gyhdoca)
