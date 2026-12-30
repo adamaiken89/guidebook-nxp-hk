@@ -53,7 +53,7 @@ A. Domain experts
 
 ---
 
-Q. (People) Who can help maintaining the diagrams?
+Q. (People) Who can help maintain the diagrams?
 
 A. Software architects?
 
@@ -110,7 +110,7 @@ A. Flow charts
 
 ## After a diagram is drawn, think about
 
-- (People) Who can help reviewing the diagrams?
+- (People) Who can help review the diagrams?
 - (Context) Can readers search the context?
 - (Context) Check typos
 - (Context) Avoid having more than 50 nodes and associations

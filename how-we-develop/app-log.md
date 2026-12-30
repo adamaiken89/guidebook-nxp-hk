@@ -19,13 +19,13 @@ Each log entry should be searchable
 
 Set the log level properly for each entry
 
-- This helps analysis and spotting abnormal behaviour
+- This helps analysis and spotting abnormal behavior
 
 > You can log ad hoc for investigation, but use `debug` or `verbose` level
 
 ## Legal compliance
 
-All log entries in the cluster are sent to DataDog (Europe) for [GDPR](https://www.wired.co.uk/article/what-is-gdpr-uk-eu-legislation-compliance-summary-fines-2018) compliance
+All log entries in the cluster are sent to Datadog (Europe) for [GDPR](https://www.wired.co.uk/article/what-is-gdpr-uk-eu-legislation-compliance-summary-fines-2018) compliance
 
 ## Log reference
 

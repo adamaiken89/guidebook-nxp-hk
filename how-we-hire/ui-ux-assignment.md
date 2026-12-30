@@ -28,7 +28,7 @@ As a construction inspector, I need a photo management application to help my da
 - It must be development-ready (i.e. engineers should be able to develop the applications based on your mockups)
 - You are free to use any resources
 - Your mockups should be in `Figma`
-- You can consider providing some descriptions on each mockups
+- You can consider providing some descriptions on each mockup
 
 ## Assessment criteria
 

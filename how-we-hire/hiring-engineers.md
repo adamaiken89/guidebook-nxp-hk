@@ -21,7 +21,7 @@ We believe Nexplore is one of the technology-oriented companies
 
 ## Process
 
-Candidates should expect there will be 2 interviews + 1 take home assignment
+Candidates should expect there to be 2 interviews + 1 take-home assignment
 
 ### Video – Matching interview (1 hour)
 
@@ -31,7 +31,7 @@ Candidates should expect there will be 2 interviews + 1 take home assignment
   - Professional background
   - Software projects worked on or in progress
   - Technical and non-technical engineering skills
-- The candidate can also learn more what and how software engineers in Nexplore are doing
+- The candidate can also learn more about what software engineers in Nexplore do and how they work
 - This is a session to understand each other, and see if the candidate fits and is really interested in that position
 
 #### Technical discussion
@@ -59,7 +59,7 @@ Candidates should expect there will be 2 interviews + 1 take home assignment
 ### Onsite/Video – Feedback and deep dive interview (1 hour)
 
 - Review and discuss the candidate’s assignment
-- Focus on the candidate’s behaviour; there may be case studies or non-engineering discussion on:
+- Focus on the candidate’s behavior; there may be case studies or non-engineering discussion on:
   - Team communication
   - Engineering processes
   - Product requirements and quality

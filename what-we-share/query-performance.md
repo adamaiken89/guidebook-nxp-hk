@@ -35,7 +35,7 @@ Table of contents
   - OLTP (Online Transaction Processing)
     - Store and query data
   - ~~OLAP (Online Analytical Processing)~~
-    - Report and summarise data for planning and management
+    - Report and summarize data for planning and management
 
 - Databases
   - Postgres
@@ -142,7 +142,7 @@ Table of contents
 1. Include non-[DML (Data Manipulation Language)](https://en.wikipedia.org/wiki/Data_manipulation_language) in a single transaction
    - Always-Slow Queries on itself, Randomly-Slow Queries
    - Including queries that are purely to fetch data
-   - Include long running function calls NOT RELATED to database
+   - Include long-running function calls NOT RELATED to database
      - send emails
      - send to service bus
      - communicate with external APIs

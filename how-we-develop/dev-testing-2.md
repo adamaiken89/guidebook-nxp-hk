@@ -4,7 +4,7 @@ Table of contents
 
 - [The objective of writing test cases](#the-objective-of-writing-test-cases)
 - [The bottom line](#the-bottom-line)
-- [Simulating behaviours and practical definition](#simulating-behaviours-and-practical-definition)
+- [Simulating behaviors and practical definition](#simulating-behaviors-and-practical-definition)
 - [Test strategies](#test-strategies)
   - [Developer – unit test](#developer--unit-test)
   - [Developer – integration test](#developer--integration-test)
@@ -21,9 +21,9 @@ Verify things working as `EXPECTED`
 - Verify things through output
 - Avoid testing any internal structures or workings
   - Test with mocking for non-configurations (No good, consider STUB)
-  - Test the data by accessing into database or cache directly (No good, please review your interfaces)
+  - Test the data by accessing the database or cache directly (No good, please review your interfaces)
 
-## Simulating behaviours and practical definition
+## Simulating behaviors and practical definition
 
 - Stub
   - return the prepared result without running the business logic

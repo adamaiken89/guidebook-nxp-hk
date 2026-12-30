@@ -58,7 +58,7 @@ Table of contents
    - Fetch data from remote call
    - Fetch data from database
 
-9. Use Javascript Feature to differentiate objects / `structs`
+9. Use JavaScript Feature to differentiate objects / `structs`
 
    - `isInstanceof` for class naming
    - `typeOf` for primitive types
@@ -69,7 +69,7 @@ Table of contents
 
 12. Avoid using `!`
 
-13. Inlay Hints is a great feature in VSCode. It can show the types inferred. Check [VS Code Settings](../what-we-use/vs-code.md#settings)
+13. Inlay Hints is a great feature in VS Code. It can show the types inferred. Check [VS Code Settings](../what-we-use/vs-code.md#settings)
 
 ## Reference
 

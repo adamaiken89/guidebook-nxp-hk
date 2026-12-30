@@ -50,7 +50,7 @@ Start with a monolith unless you are certain you have enough engineers and [C10k
 
 - Clear boundary
 
-  - ✓ Mature production that fits scaling and organisation needs
+  - ✓ Mature production that fits scaling and organization needs
   - ✗ Startup / MVP / new projects
 
 - More services

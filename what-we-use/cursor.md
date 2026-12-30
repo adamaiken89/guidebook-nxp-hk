@@ -9,7 +9,7 @@ It is a VERY new tool. Today is 23 February 2026 and the version is `2.5.17`.
 
 ## What it can do
 
-Nearly everything VSCode could offer, and a couple of code generation & execution tools
+Nearly everything VS Code could offer, and a couple of code generation & execution tools
 
 - Tab
   **Code Completion**

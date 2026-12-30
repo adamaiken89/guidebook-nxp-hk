@@ -6,7 +6,7 @@
 
 `Always leave the code better than you found it`
 
-You should consider tidy up the code at the same time you submit a change.
+You should consider tidying up the code at the same time you submit a change.
 
 For example:
 

@@ -80,7 +80,7 @@ API interfaces are very important
 
 REST is NOT necessary
 
-- However, we should apply some of constraints to make our API style consistent
+- However, we should apply some of the constraints to make our API style consistent
 - For more information, see [REST API](../what-we-share/rest-api.md)
 
 - If using REST, PUT is often simpler to implement than PATCH
@@ -91,7 +91,7 @@ REST is NOT necessary
 
 ### Transaction
 
-Make sure change from multiple SQL queries applied atomically and rollback the change if some errors occurs
+Make sure changes from multiple SQL queries are applied atomically and roll back the changes if any errors occur
 
 - Should ONLY be used when modifying data
 

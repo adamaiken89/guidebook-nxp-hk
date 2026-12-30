@@ -78,7 +78,7 @@ And you know how we communicate between engineers and stakeholders.
 
 ## How we learn and share
 
-You know how to learn from others, provide feedback and share what your insights with peers.
+You know how to learn from others, provide feedback and share your insights with peers.
 
 - [30-30 Meeting](how-we-share/30-30.md)
 - [Backend Catch-up](how-we-share/backend-catch-up.md)

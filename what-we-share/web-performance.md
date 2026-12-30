@@ -53,7 +53,7 @@ Caution: It does not work for the first time load
 1a. What can be cached
 
 - HTML file
-- Javascript files
+- JavaScript files
 - CSS files
 - AOB - images, fonts, robot.txt, favicon
 

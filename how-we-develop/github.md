@@ -50,7 +50,7 @@ Table of contents
 
 ## Category
 
-Each repository should have a couple of topics (= #hashtag). It helps filtering and querying repository data by `gh`
+Each repository should have a couple of topics (= #hashtag). It helps filter and query repository data by `gh`
 
   | **topic**                 | **meaning**       |
   | ------------------------- | ----------------- |

@@ -95,7 +95,7 @@ Most of the images are soft-linked from the original plugin page
 
 ![jwt-decode](https://raw.githubusercontent.com/jflbr/jwt-decoder/master/images/demo-from-untitled-document.gif)
 
-- Decode JWT Token in VSCode
+- Decode JWT Token in VS Code
 
 ---
 
@@ -135,7 +135,7 @@ Most of the images are soft-linked from the original plugin page
 
 ![Live Share](https://user-images.githubusercontent.com/116461/47793782-4d253500-dcdc-11e8-9c76-3d9d5b474d9d.png)
 
-- Live sharing and collaboration tool on VScode
+- Live sharing and collaboration tool on VS Code
 
 ---
 

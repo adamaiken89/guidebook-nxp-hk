@@ -27,12 +27,12 @@ For the full explanation, see [SAFe – Continuous delivery pipeline](https://sc
 
 ### 2.1. Practical considerations
 
-We can simply define the whole processes by two parts
+We can simply define the whole process in two parts
 
 - Continuous Delivery Pipelines
   - Machine handling all the repeated tasks
 - Release ROTA
-  - The person compensates on non-repeated tasks and irregular blockers
+  - The person takes care of non-repeated tasks and irregular blockers
 
 The important elements of Continuous Delivery are
 
@@ -48,7 +48,7 @@ The important elements of Continuous Delivery are
 
 - Some parts can be automated
 
-  - Often provides fast, repeatable, standardised and unified response
+  - Often provides fast, repeatable, standardized and unified response
   - We use Microsoft Teams (ChatOps) as our single platform for notifications
 
 - Some parts need human involvement
@@ -80,11 +80,11 @@ There are many cases that cause the delivery to be blocked
   - Realtime Monitoring on Production Environments
   - Code Review from Peers
 - We might probably need further investigation, confirmation
-- That is why we have release manager to focus on those stuff
+- That is why we have a release manager to focus on those things
 
-- Dedicated to review the issues from APM, pipelines sit in chatOps
+- Dedicated to reviewing the issues from APM, pipelines sit in ChatOps
 - If issues appear and block the delivery flow, `Release Manager` should be aware of those and fix those ASAP
-- `Release Manager` is a shared responsibility, i.e. every engineer should take part of it
+- `Release Manager` is a shared responsibility, i.e. every engineer should take part in it
 
 ## 4. Reference
 

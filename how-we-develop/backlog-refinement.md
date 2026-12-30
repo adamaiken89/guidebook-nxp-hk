@@ -49,7 +49,7 @@ Break down the tasks if the estimation is larger than 5
 
 - 8 (very complicated, expected a week)
 
-- 13 (it will be super huge that we cannot imagine, even cant estimate the timeline)
+- 13 (it will be super huge that we cannot imagine, even can't estimate the timeline)
 
 - [Spike](https://www.visual-paradigm.com/scrum/what-is-scrum-spike)
 

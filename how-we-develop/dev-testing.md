@@ -57,7 +57,7 @@ Before it starts, can you tell
 3. What we prefer to have test case files
 
    - Filename should end with `.spec.ts`
-   - Plugin Recommended for VSCode: `Jest Runner`
+   - Plugin Recommended for VS Code: `Jest Runner`
    - Can run the spec files immediately when you save the `.spec.ts` files
 
 4. Learn what is [snapshot testing](https://jestjs.io/docs/snapshot-testing)
@@ -108,8 +108,8 @@ Before it starts, can you tell
     ```
 
 8. Scrolling fatigue
-   - If there are a lot of variables initialize in `beforeEach` function, reader needs to scroll up a lot to understand the set up.
-     To be more intuitively, consider creating a setup function with a proper name for readability.
+   - If there are a lot of variables initialize in `beforeEach` function, reader needs to scroll up a lot to understand the set-up.
+     To be more intuitive, consider creating a setup function with a proper name for readability.
 
     ```typescript
     let folders: Folder[];
@@ -207,13 +207,13 @@ Before it starts, can you tell
     a. Functional approaches
 
     - Function as Parameter
-    - Factory Functions (a.k.a Higher Order Functions)
+    - Factory Functions (a.k.a. Higher Order Functions)
     - Constructor Functions
 
     b. Object Oriented Approaches
 
     - Class Constructor Injection
-    - Object as Parameter (a.k.a 'duck typing')
+    - Object as Parameter (a.k.a. 'duck typing')
     - Common Interface as Parameter (for this we'll use TypeScript)
 
 13. Pay extra attention to the terms like `mocks`, `stubs`, `fake` and `double`. There are several different definitions.

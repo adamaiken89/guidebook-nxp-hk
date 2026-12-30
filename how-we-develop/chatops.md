@@ -8,7 +8,7 @@ Table of contents
   - [GitHub](#github)
   - [RSS](#rss)
   - [Jira cloud](#jira-cloud)
-  - [DataDog](#datadog)
+  - [Datadog](#datadog)
   - [Figma](#figma)
 - [Reference](#reference)
 
@@ -90,20 +90,20 @@ Stream most notifications to [Microsoft Teams](https://www.microsoft.com/en-us/m
 
 ---
 
-### DataDog
+### Datadog
 
-#### DataDog – Channels <!-- omit in toc -->
+#### Datadog – Channels <!-- omit in toc -->
 
 - Channels in the team: `DataDog Monitor`
   > Ask your engineering lead for access to those channels or teams
 
 - For the integration guide, see [Integration with Microsoft Teams](https://docs.datadoghq.com/integrations/microsoft_teams)
 
-#### DataDog – Setup <!-- omit in toc -->
+#### Datadog – Setup <!-- omit in toc -->
 
 - N/A
 
-#### DataDog – Benefits <!-- omit in toc -->
+#### Datadog – Benefits <!-- omit in toc -->
 
 - Notifications from the running backend APIs in case there are any errors
 

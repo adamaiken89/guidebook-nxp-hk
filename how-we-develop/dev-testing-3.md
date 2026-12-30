@@ -192,7 +192,7 @@ describe('#getAnimalData', () => {
 - Apply common test patterns
   - Arrange Act Assert (AAA)
   - USE
-- Only share **application set up** across tests on hooks. Never share **test set up** on hooks. Consider factory functions
+- Only share **application set-up** across tests on hooks. Never share **test set-up** on hooks. Consider factory functions
 - To keep tests clean, extract the business logic  into functions
 
 ## Reference
