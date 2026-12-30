@@ -54,7 +54,7 @@ See [MockAPI documentation](https://github.com/mockapi-io/docs/wiki)
 ## Assessment criteria
 
 - A functional App
-- Easy-to-follow implementations (state management, widgets, etc)
+- Easy-to-follow implementations (state management, widgets, etc.)
 - Good coding styles and formatting
 
 ## Submission

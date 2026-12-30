@@ -8,6 +8,6 @@
 2. Structural patterns (understandability)
    1. Widely applicable across different programming paradigms
    2. Help organize and structure business logic into smaller, manageable components
-3. Behavioural patterns (complexity)
+3. Behavioral patterns (complexity)
    1. Manage data flow and communication between objects efficiently
    2. Reduce complexity in handling data dependencies and state management

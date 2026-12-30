@@ -96,7 +96,7 @@ At NEXPLORE, DoD is not universal. Each project defines its own DoD before start
 
 - Draft
   - Placeholders for incomplete ticket details
-- Cancelled
+- Canceled
   - No longer valid
 - Blocked
   - Blocked from progressing

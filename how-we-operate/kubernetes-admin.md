@@ -29,7 +29,7 @@ Table of contents
 - [krew](https://github.com/kubernetes-sigs/krew)
   - Install plugins for kubectl
 - [kubecolor](https://kubecolor.github.io)
-  - Colourise kubectl output
+  - Colorize kubectl output
 
 ![kubecolor](../what-we-share/kubecolor.png)
 

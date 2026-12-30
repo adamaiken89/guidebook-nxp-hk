@@ -73,7 +73,7 @@ EXPORT BAR=bar # environment variable
 
 - Avoid using Python in HelmCharts as inline script
   - both use indentations
-  - can be error prone
+  - can be error-prone
   - no syntax highlight and static analyzing on editors
 
 ## Reference

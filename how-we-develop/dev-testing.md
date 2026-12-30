@@ -210,7 +210,7 @@ Before it starts, can you tell
     - Factory Functions (a.k.a. Higher Order Functions)
     - Constructor Functions
 
-    b. Object Oriented Approaches
+    b. Object-Oriented Approaches
 
     - Class Constructor Injection
     - Object as Parameter (a.k.a. 'duck typing')

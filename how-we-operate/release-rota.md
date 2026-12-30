@@ -82,7 +82,7 @@ There are many cases that cause the delivery to be blocked
 - We might probably need further investigation, confirmation
 - That is why we have a release manager to focus on those things
 
-- Dedicated to reviewing the issues from APM, pipelines sit in ChatOps
+- The Release Manager is dedicated to reviewing issues from APM and pipelines in ChatOps
 - If issues appear and block the delivery flow, `Release Manager` should be aware of those and fix those ASAP
 - `Release Manager` is a shared responsibility, i.e. every engineer should take part in it
 

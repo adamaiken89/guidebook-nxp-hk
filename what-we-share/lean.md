@@ -89,7 +89,7 @@ Table of contents
 - Eliminate waste is the core concept on Lean, but who to execute?
 - In practice we expect a lot of work to be necessary waste. That is why we do it.
   - How to figure out those are actually PURE waste?
-- The stakeholder can delay the decision making ONLY IF the system is FLEXIBLE. Flexibility introduces complexity.
+- The stakeholder can delay the decision-making ONLY IF the system is FLEXIBLE. Flexibility introduces complexity.
   - Who and by What to decide?
 
 ## Reference

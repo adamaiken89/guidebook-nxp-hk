@@ -112,7 +112,7 @@ Table of contents
   - Do not arrange any extra work
 - Get help if necessary
 - Errors
-  - Fix those only if it a critical blockers
+  - Fix those only if they are critical blockers
   - Avoid adding something not on the scope
 
 ## Follow-ups

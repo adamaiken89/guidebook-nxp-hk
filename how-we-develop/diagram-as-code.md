@@ -35,7 +35,7 @@ For compatibility and auditing reasons, we draw our diagrams as code.
 
 - Themes
   - Default – Good in most cases
-  - Base – For customisation
+  - Base – For customization
   - Dark – Good for dark mode
   - Forest – Green gradient palette
   - Neutral – Printing on paper
